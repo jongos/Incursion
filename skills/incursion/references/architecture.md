@@ -11,3 +11,5 @@ Start with one essential write and the next useful read. Trace a cold start, unc
 - Identify deployment units, configuration and secret boundaries, migrations, health signals, backup and restore objectives, rollback and compatibility. Prefer existing runtime and one deployable unit until isolation, scaling or reliability demands more. Separate a deployment plan from permission to execute it.
 
 For each path show the expensive step, what repeats, which work disappears on reuse, and what must be recomputed. Compare alternatives under the same workload and failure cases.
+
+For handoffs, specify whose view is current, which edits invalidate review, who resolves a lost reply and what re-entry reveals. Bind reversals to the original operation and resource version. Test retry after reassignment and after access revocation. Require an explicit owner and evidence for abandonment or escalation.

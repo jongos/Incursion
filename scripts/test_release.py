@@ -3,7 +3,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
-from check_release import build, digest, filename, verify
+from check_release import build, check_archive, digest, filename, verify
 from validate import ROOT, validate
 
 
@@ -19,8 +19,10 @@ class Checks(unittest.TestCase):
             target.write_bytes(data.replace(b"\n", b"\r\n"))
         (self.root / "docs").mkdir()
         (self.root / "downloads").mkdir()
-        for name in ("docs/index.html", *map(lambda p: p.relative_to(ROOT), (ROOT / "downloads").glob("*.zip*")),
-                     "README.md", "tests/behavior.md", "VERSION", "CHANGELOG.md"):
+        archive = filename(ROOT)
+        for name in ("docs/index.html", f"downloads/{archive}", f"downloads/{archive}.sha256",
+                     "README.md", "tests/behavior.md", "tests/results.md", "tests/fixture/index.html",
+                     "VERSION", "CHANGELOG.md"):
             target = self.root / name
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_bytes((ROOT / name).read_bytes())
@@ -33,6 +35,32 @@ class Checks(unittest.TestCase):
     def test_drift(self):
         (self.root / "VERSION").write_bytes(b"v9.9.9")
         self.assertRaises(ValueError, filename, self.root)
+
+    def mutate(self, relative, before, after):
+        target = self.root / relative
+        original = target.read_text(encoding="utf8")
+        self.assertIn(before, original)
+        target.write_text(original.replace(before, after, 1), encoding="utf8")
+
+    def test_missing_anchor(self):
+        self.mutate("docs/index.html", 'href="#install"', 'href="#missing"')
+        self.assertRaisesRegex(ValueError, "Broken anchor", filename, self.root)
+
+    def test_wrong_download_host(self):
+        self.mutate("docs/index.html", "raw.githubusercontent.com", "invalid.example")
+        self.assertRaisesRegex(ValueError, "Landing page actions", filename, self.root)
+
+    def test_readme_viewer(self):
+        self.mutate("README.md", "raw.githubusercontent.com", "github.com")
+        self.assertRaisesRegex(ValueError, "README ZIP", filename, self.root)
+
+    def test_stale_archive(self):
+        folder = self.root / "downloads"
+        name = filename(self.root)
+        check_archive(folder, name, self.files)
+        self.mutate("skills/incursion/references/design.md", "# ", "# Revised ")
+        self.assertRaisesRegex(ValueError, "design.md", check_archive,
+                               folder, name, validate(self.root))
 
     def test_missing(self):
         (self.core.parent / "references/design.md").unlink()

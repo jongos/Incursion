@@ -38,7 +38,7 @@ def validate(root=ROOT):
                          r'  default_prompt: "Use \$incursion [^"\n]+"\n',
                          files["agents/openai.yaml"]), "Invalid interface")
     docs = {name: read(root / name) for name in
-            ("README.md", "CHANGELOG.md", "tests/behavior.md")}
+            ("README.md", "CHANGELOG.md", "tests/behavior.md", "tests/results.md")}
     for name, body in {**files, **docs}.items():
         if not name.endswith(".md"):
             continue

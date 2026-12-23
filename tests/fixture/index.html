@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Tasks</title>
+<h1>Tasks</h1><ol><li>Archive <span id="status">Failed</span></li><li>Review · Done</li></ol>
+<script>
+let attempts = 0
+async function retry() {
+  attempts++
+  await new Promise(resolve => setTimeout(resolve, 400))
+  if (attempts === 1) throw Error("Still unavailable")
+}
+</script></html>

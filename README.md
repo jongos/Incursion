@@ -1,20 +1,28 @@
 # Incursion
 
-**Turn the strongest ideas from several products into one original product plan.**
+**Give Codex two or more product references and a goal. Incursion shows what to keep, what to change and how to build an original product.**
 
-[Visit the landing page](https://jongos.github.io/Incursion/) · [Download the skill ZIP](downloads/incursion-v0.1.0.zip) · [Explore Hex Men](https://github.com/jongos/Hex-Men)
+[Visit the landing page](https://jongos.github.io/Incursion/) · [Download the skill ZIP](https://raw.githubusercontent.com/jongos/Incursion/main/downloads/incursion-v0.1.1.zip) · [Explore Hex Men](https://github.com/jongos/Hex-Men)
 
-Give Codex a goal and two or more websites, apps, screenshots, repositories or product descriptions. Incursion studies each separately, then explains which ideas work together, which conflict and what you could build that neither reference offers on its own.
+Use websites, apps, screenshots, repositories or product descriptions. Incursion examines each separately before comparing ideas and resolving conflicts.
 
 ## Install
 
-1. Download the ZIP above and check its [SHA-256 checksum](downloads/incursion-v0.1.0.zip.sha256). If you already have an incursion folder, preserve any local changes before updating.
-2. Extract the archive into `~/.codex/skills/` or copy the complete `skills/incursion` directory from this repository. Check that you have `~/.codex/skills/incursion/SKILL.md`.
-3. Restart Codex, attach your references and invoke `$incursion`.
+Already have Incursion? Save any local changes outside the skills folder before updating. Keep the previous folder as a backup until the new version works. If you use a skill manager, update through that manager.
+
+1. Download the ZIP above and check its [SHA-256 checksum](https://github.com/jongos/Incursion/blob/main/downloads/incursion-v0.1.1.zip.sha256).
+2. Extract the ZIP into `~/.codex/skills/` or copy the complete `skills/incursion` folder from this repository. Check for `~/.codex/skills/incursion/SKILL.md`. If you see two nested incursion folders, move the inner one up a level.
+3. Restart Codex and try the prompt below. If the update fails, restore your saved folder and restart Codex.
 
 The skill works independently. No companion skills, services or Python runtime are required for use.
 
 ## Try It
+
+Start without attachments.
+
+> Use $incursion to plan a repair queue from two fictional references. A dispatch board shows urgency and a Claim button. A notebook guide says technicians can add dated notes and only supervisors can release claims. What happens if a note arrives during review or two technicians claim the same job? Give me a plan only.
+
+With your own sources, attach the files or provide authorized links and name the tasks you need to preserve.
 
 > Use $incursion to design a repair queue from this board screenshot and these notebook docs. Keep supervisor recovery. Show what happens when two technicians claim the same job.
 
@@ -36,7 +44,7 @@ Ask for a full plan, a change to an existing product or a focused architecture r
 
 ## Project Files
 
-Candidate v0.1.0 · [Skill entry](skills/incursion/SKILL.md) · [Behavior checks](tests/behavior.md) · [Landing page source](docs/index.html)
+Candidate v0.1.1 · [Skill entry](skills/incursion/SKILL.md) · [Behavior checks](tests/behavior.md) · [Evaluation results](tests/results.md) · [Landing page source](docs/index.html)
 
 ## Maintainer checks
 
@@ -45,9 +53,11 @@ From this directory with Python 3.10+ and no third-party packages, run
 ```text
 python -B scripts/validate.py
 python -B scripts/test_release.py
-python -B scripts/check_release.py
+python -B scripts/check_release.py --verify
 ```
 
-The release check builds in memory. Add --write to create the ZIP and SHA-256 sidecar in dist without replacing files. Use --verify to check the published files in downloads against the current source. Distribute only the skill directory. The scripts and evaluation prompts stay here. Checks cover this repository's simple Markdown links and fixed metadata format. They do not establish behavioral quality or live performance.
+The final command compares the ZIP and checksum in downloads against the current skill. Running check_release.py without options tests an in-memory build only. For a new version, update VERSION, the README version and links, the landing page download and the first changelog entry. Run `python -B scripts/check_release.py --write`, copy both new files from dist to downloads, then run all three checks above. The writer refuses to overwrite files.
 
-The entry is limited to 4 KiB, each reference to 6 KiB, the installed text to 32 KiB and the ZIP to 24 KiB. Measure UTF-8 with LF line endings. Copy both generated files from dist to downloads for a new version. Update VERSION, the README candidate and filename, and the first changelog entry together. Review behavioral outcomes before release.
+Review the behavioral scenarios separately before publishing. Offline checks verify the package and link targets. They cannot establish usability, remote availability or live performance.
+
+The entry is limited to 4 KiB, each reference to 6 KiB, the installed text to 32 KiB and the ZIP to 24 KiB. Measure UTF-8 with LF line endings.

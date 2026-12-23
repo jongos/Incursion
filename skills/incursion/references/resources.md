@@ -6,6 +6,12 @@ Apply to analysis, implementation and proposed runtime. Honor stricter user limi
 
 Start with one representative path per product and targeted sections. A proposed first pass per reference allows three relevant views or files, up to 1 MiB of extracted text, one active inspection, zero bulk mirrors, zero persistent raw captures and zero extra model calls. These are planning limits for deliberate extraction, not a guarantee about browser network traffic. For hard transfer limits use metered tools or supplied material. Reuse notes by locator and revision. At a limit summarize gaps, justify any expansion within scope and stop before exceeding agreed limits. Never silently omit a reference.
 
+### Budget the whole comparison
+
+Set a total before starting. For example, cap the initial survey at 24 views and 4 MiB of extracted text across all products, with the per-reference limits above still in force. At 20 products, reserve one view and up to 128 KiB each (2.5 MiB total), leaving four views and 1.5 MiB for questions that could change a decision. Count repeat reads and retries against both limits. Record actual use separately from estimates. Do not infer transfer size from extracted text.
+
+Reserve coverage for every source before deepening any one. Prioritize missing permissions, critical dependencies and recovery. If even the survey cannot fit, report uncovered sources and propose a smaller scope or staged plan within the agreed limit. Stop at the cap. Compare against a deeper pass on the same fixtures when warranted. If a critical dependency disappears, keep the deeper treatment for that decision or leave it unresolved.
+
 ## Product and build
 
 Compare reuse, a smaller design and the candidate. For every service, library, data copy, index, cache, model or worker name the constraint it solves and a measurable trigger. Eliminate duplicate transformations before moving them elsewhere. Prefer deterministic logic for stable rules. Where inference is justified bound inputs, tokens, retries, calls per task and total spend, deduplicate permitted identical work and provide a fallback.
