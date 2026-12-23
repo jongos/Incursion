@@ -5,7 +5,7 @@ import re
 ROOT = Path(__file__).resolve().parents[1]
 SKILL = ROOT / "skills" / "incursion"
 REFS = {f"references/{name}.md" for name in
-        "architecture delivery design evidence examples resources synthesis".split()}
+        "architecture blending delivery design evidence examples resources synthesis".split()}
 EXPECTED = REFS | {"SKILL.md", "agents/openai.yaml"}
 
 
@@ -38,7 +38,7 @@ def validate(root=ROOT):
                          r'  default_prompt: "Use \$incursion [^"\n]+"\n',
                          files["agents/openai.yaml"]), "Invalid interface")
     docs = {name: read(root / name) for name in
-            ("README.md", "CHANGELOG.md", "tests/behavior.md", "tests/results.md")}
+            ("README.md", "RESEARCH.md", "CHANGELOG.md", "tests/behavior.md", "tests/results.md")}
     for name, body in {**files, **docs}.items():
         if not name.endswith(".md"):
             continue

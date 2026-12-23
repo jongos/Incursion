@@ -2,6 +2,18 @@
 
 All source details below are fictional. The examples illustrate selected decisions.
 
+## Rehearsal loops × document history
+
+Fictional inputs. A musician repeats a difficult bar with a lead-in. An editor records which paragraphs changed. A speaker needs to rehearse a revised talk.
+
+- Connect them by making a practice list of changed paragraphs.
+- Change the feedback loop. When the speaker stumbles, widen the practice window by one sentence on each side of the revised passage.
+- Change the unit of practice. Rehearse the transition into each edit. Show the unchanged cue, hide the revised opening, then let the speaker reveal it and mark the transition ready.
+
+All three need edits to locate the material and loops to practice it. Without the edits, selection is manual. Without loops, the list is just a diff, the practice window cannot adapt and the cue is only text.
+
+Choose the third if speakers lose their place entering a revision. Without history they must locate each edit. Without rehearsal they only read a diff. Neither premise supplies a recall test tied to an edit. Keep private progress by passage and revision. A later edit reopens only affected transitions. Offer a keyboard reveal and use the title as the opening cue when no earlier sentence exists. Compare missed transitions with rereading a diff. Drop the extra step if it adds time without improving recall.
+
 ## Benchlight, a shared repair queue
 
 T1 lets a technician claim a repair after reviewing its history. T2 lets a supervisor release an abandoned claim. No automated assignment.

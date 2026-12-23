@@ -1,4 +1,4 @@
 interface:
   display_name: "Incursion"
-  short_description: "Design an original product from multiple references"
-  default_prompt: "Use $incursion to compare these references and synthesize an original product spec, design system and architecture."
+  short_description: "Where Worlds Collide · Blend ideas across domains"
+  default_prompt: "Use $incursion to blend these two worlds into an original digital interaction. Show how the rules interact and what breaks without each one."

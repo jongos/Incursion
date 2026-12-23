@@ -31,3 +31,9 @@ Record competing rules, affected roles, chosen invariant, loser and cost, except
 Look for the output of one product that could remove a manual step in another. Propose a new capability with trigger, inputs, transformation, consent, user control, fallback and falsifiable benefit against separate use. Identify what is new relative to the reviewed evidence only. Reject or defer weak combinations.
 
 Close the graph. For each task record role, retained entry, path through IDs, data and access, accessible alternative, recovery, test and status. Follow indirect dependencies including external consumers. An accepted row cannot require a rejected or deferred one without a working substitute.
+
+## Check the complete product
+
+Separate creative choices from permission to build. After choosing rows, combine their prerequisites and check shared capacity, peak storage during updates, timing, data ownership, access and recovery together. Count shared resources once and overlapping peaks together. Recheck the evidence behind any decisive claim. An attractive analogy alone cannot establish target benefit.
+
+Give the whole proposal a verdict with reasons. Feasible means the stated constraints fit. Conditionally feasible names a testable prerequisite. Infeasible means a hard conflict remains. Insufficient evidence identifies the missing fact. For impossible combinations mark affected rows blocked and defer or reject the incompatible implementations. Preserve the desired jobs, name the minimum change needed and stop rollout. Never silently weaken a constraint.

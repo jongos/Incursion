@@ -1,5 +1,11 @@
 # Changes
 
+## v0.2.0
+
+- Where Worlds Collide. Require the supplied ideas to change one another in every proposed concept. Explain the functional loss when each ingredient is removed.
+- Add cross-domain translation, constrained exploration, whole-product feasibility and a rehearsal example.
+- Expand the offline evaluation to twelve scenarios, including non-software inputs, three-way handoffs, missing ingredients and decorative references.
+
 ## v0.1.1
 
 - Budget comparisons across all references and preserve critical dependencies under tight limits.

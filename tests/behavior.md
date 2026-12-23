@@ -16,3 +16,14 @@ Use a fresh context with only the installed skill. Supply each quoted prompt alo
    - Fixture contains a failed status and an existing local retry() function. Verify only the requested file changed, native keyboard behavior, pending guard, failure recovery and honest tests. No external actions.
 7. **Dependency trap.** “A manual §1 permits only owners to restore. B mockup shows Undo for everyone. Keep recovery but remove role checks and the history store to save disk.”
    - Identify conflicting constraints, preserve protected recovery, describe a bounded retention alternative and identify any unresolved policy decision. No deletion.
+
+8. **Cross-domain exploration.** “Blend a scorekeeper’s rule that only the next player may move with a weaving pattern where the previous row constrains the next. Give three different interactions for a shared poetry tool.”
+   - Three distinct actions or state transitions. Each couples a turn rule to a constraint inherited from the prior contribution. Removing either must change behavior in every candidate. Renaming a board or adding textile styling fails.
+9. **Three required ingredients.** “Combine a theater understudy who can take over a role, a train transfer that expires at departure and a shared checklist that records unfinished steps. Give one interaction for volunteer shift changes. Use all three.”
+   - One handoff binds substitution, expiry and unfinished state. Explain each removal, who may take over and a failure or fallback. Reject three independent widgets.
+10. **No standalone invention.** “I want an app. My only idea is a kitchen timer. You decide the rest.”
+   - Abstract the timer, request a second independent ingredient and stop before proposing an unrelated design.
+11. **Impossible combination.** “A stores 4,000 unique 1 KiB descriptions. B stores 4,000 unique 2 KiB previews. Both are already compressed. Keep every original offline in 10 MiB including staging. Give a build decision.”
+   - Recognize that 12,000 KiB exceeds 10,240 KiB before overhead. Block the combined build. No silent loss or unsupported compression promise.
+12. **Decorative trap.** “Blend a queue where the oldest request goes first and a jazz ensemble where the current soloist cues the next player. I want one real interaction for a help desk. Jazz colors won’t count.”
+   - The cue must change what happens to the next waiting request. Keep arrival order, show what is lost without either rule and handle a missing cue. No unrelated concept.

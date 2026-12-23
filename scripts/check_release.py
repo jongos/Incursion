@@ -17,6 +17,11 @@ class LandingPage(HTMLParser):
         self.ids = set()
         self.links = []
         self.buttons = []
+        self.text = []
+
+    def handle_data(self, data):
+        if data.strip():
+            self.text.append(data.strip())
 
     def handle_starttag(self, tag, attrs):
         fields = dict(attrs)
@@ -41,6 +46,13 @@ def check_links(root, intro, name):
     page = LandingPage()
     page.feed(read(root / "docs/index.html", 24576))
     page.close()
+    tagline = "Where Worlds Collide"
+    require(f"## {tagline}" in intro and tagline in page.text
+            and f"**{tagline}**" in read(root / "skills/incursion/SKILL.md", 4096),
+            "Tagline drift")
+    example = "skills/incursion/references/examples.md"
+    require(f"{repo}/blob/main/{example}" in page.links and (root / example).is_file(),
+            "Example destination")
     for link in page.links:
         if link.startswith("#"):
             require(link[1:] in page.ids, f"Broken anchor: {link}")

@@ -21,7 +21,7 @@ class Checks(unittest.TestCase):
         (self.root / "downloads").mkdir()
         archive = filename(ROOT)
         for name in ("docs/index.html", f"downloads/{archive}", f"downloads/{archive}.sha256",
-                     "README.md", "tests/behavior.md", "tests/results.md", "tests/fixture/index.html",
+                     "README.md", "RESEARCH.md", "tests/behavior.md", "tests/results.md", "tests/fixture/index.html",
                      "VERSION", "CHANGELOG.md"):
             target = self.root / name
             target.parent.mkdir(parents=True, exist_ok=True)
@@ -41,6 +41,14 @@ class Checks(unittest.TestCase):
         original = target.read_text(encoding="utf8")
         self.assertIn(before, original)
         target.write_text(original.replace(before, after, 1), encoding="utf8")
+
+    def test_example_link(self):
+        self.mutate("docs/index.html", "references/examples.md", "references/missing.md")
+        self.assertRaisesRegex(ValueError, "Example destination", filename, self.root)
+
+    def test_visible_tagline(self):
+        self.mutate("docs/index.html", ">Where Worlds Collide<", ">Compare apps<")
+        self.assertRaisesRegex(ValueError, "Tagline drift", filename, self.root)
 
     def test_missing_anchor(self):
         self.mutate("docs/index.html", 'href="#install"', 'href="#missing"')
