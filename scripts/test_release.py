@@ -20,14 +20,25 @@ class Checks(unittest.TestCase):
         (self.root / "docs").mkdir()
         (self.root / "downloads").mkdir()
         archive = filename(ROOT)
-        for name in ("docs/index.html", "docs/worlds.webp", "docs/mobile.webp", "docs/incursion.svg", f"downloads/{archive}", f"downloads/{archive}.sha256",
-                     "README.md", "RESEARCH.md", "tests/behavior.md", "tests/results.md", "tests/blind.md", "tests/briefs.txt",
+        (self.root / "tests/next").mkdir(parents=True, exist_ok=True)
+        for name in ("tests/next/README.md", "tests/next/behavior.md", "tests/roadmap.md",
+                     "tests/next/legacy/briefs.txt", "tests/next/a/briefs.txt", "tests/next/b/briefs.txt",
+                     "docs/index.html", "docs/worlds.webp", "docs/mobile.webp", "docs/incursion.svg", f"downloads/{archive}", f"downloads/{archive}.sha256",
+                     "README.md", "ROADMAP.md", "RESEARCH.md", "tests/behavior.md", "tests/results.md", "tests/blind.md", "tests/briefs.txt",
                      "tests/comparison/packet0.json", "tests/retest/packet0.json", "tests/retest/votes0.json", "tests/fixture/index.html",
                      "VERSION", "CHANGELOG.md", "LICENSE"):
             target = self.root / name
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_bytes((ROOT / name).read_bytes())
         self.core = self.root / "skills/incursion/SKILL.md"
+
+    def test_preview_evidence(self):
+        from contextlib import redirect_stdout
+        from io import StringIO
+        from compare import score
+        for folder in ("a", "b", "legacy"):
+            with redirect_stdout(StringIO()):
+                score(ROOT / "tests/next" / folder)
 
     def test_blank_canvas(self):
         interface = self.core.parent / "agents/openai.yaml"

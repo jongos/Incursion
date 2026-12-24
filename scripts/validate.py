@@ -37,7 +37,8 @@ def validate(root=ROOT):
                          r'  short_description: "[^"\n]{25,64}"\n',
                          files["agents/openai.yaml"]), "Invalid interface")
     docs = {name: read(root / name) for name in
-            ("README.md", "RESEARCH.md", "CHANGELOG.md", "tests/behavior.md", "tests/results.md", "tests/blind.md")}
+            ("README.md", "ROADMAP.md", "RESEARCH.md", "CHANGELOG.md", "tests/behavior.md", "tests/results.md", "tests/blind.md",
+             "tests/roadmap.md", "tests/next/README.md", "tests/next/behavior.md")}
     for name, body in {**files, **docs}.items():
         if not name.endswith(".md"):
             continue

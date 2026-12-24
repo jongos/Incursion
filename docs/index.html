@@ -77,6 +77,11 @@ label{margin-bottom:6px}
 .sky,nav,.hero:before,.actions,.pickers{display:none}header{position:static;background:none}
 .hero,.wrap{padding:24px 0;break-inside:avoid}h1{filter:none}blockquote{background:none}
 }
+#turns{max-width:780px}
+#turns details{border-top:1px solid var(--rule);padding:18px 0}
+#turns summary{font:normal clamp(21px,3vw,30px)/1.35 Georgia,serif;color:var(--gold);cursor:pointer}
+#turns p{max-width:61ch;margin:14px 0 6px}
+#turns strong{color:var(--mint)}
 </style></head><body>
 <header><a class="brand" href="https://jongos.github.io/Hex-Men/"><svg width="34" height="30" viewBox="0 0 36 30" fill="none" stroke-width="2" aria-hidden="true"><circle cx="12" cy="17" r="10" stroke="#8ee3c0"/><circle cx="24" cy="13" r="10" stroke="#ffd294"/></svg>Hex Men</a><nav><a href="#example">Examples</a><a href="https://github.com/jongos/Incursion">GitHub ↗</a></nav></header>
 <main>
@@ -84,7 +89,7 @@ label{margin-bottom:6px}
 <picture><source media="(max-width: 600px)" srcset="mobile.webp"><img class="sky" src="worlds.webp" alt="" fetchpriority="high"></picture>
 <h1><img src="incursion.svg" alt="Incursion" width="720" height="112" style="height:auto"></h1>
 <p class="tag">Where Worlds Collide</p>
-<p class="intro">Incursion is a Codex skill that combines ideas from different worlds. Bring a problem, a product or half a thought.</p>
+<p class="intro">Give Codex half a thought. Incursion finds a rule from another world and shows you what the two can do together.</p>
 <div class="actions"><a class="button" href="#install">Get Incursion <span aria-hidden="true">↓</span></a><a href="#example">Try a Collision ↓</a></div>
 </section>
 <section class="wrap" id="example" aria-labelledby="mix">
@@ -102,6 +107,18 @@ label{margin-bottom:6px}
 </div>
 <a href="https://github.com/jongos/Incursion/blob/main/skills/incursion/references/examples.md">Read the worked examples ↗</a>
 </section>
+<section class="wrap" id="turns" aria-labelledby="turn-title">
+<span class="eyebrow">One idea · Three turns</span>
+<h2 id="turn-title">Change your mind.</h2>
+<p>Open each turn to see how a restaurant forecast becomes a game for friends. These are written examples you can try in Codex.</p>
+<details open><summary>“Prediction markets for restaurants?”</summary>
+<p><strong>Last plate.</strong> Will the brisket last until seven? Diners revise their guesses as orders come in. You can move dinner earlier if the crowd thinks you’ll miss out. The kitchen confirms the last serving.</p></details>
+<details><summary>“I meant finding the next big thing.”</summary>
+<p><strong>Call the hit.</strong> Each friend picks a pop-up dish they think will earn a permanent spot. The group revisits the menu next month. A dated menu settles the prediction. Keep uncertain results open.</p></details>
+<details><summary>“Can we do it without accounts?”</summary>
+<p><strong>Seal the prediction.</strong> Drop anonymous picks in an envelope at dinner. Open it next month and share a dish that made the cut. If none made the menu, ask what replaced them.</p>
+<p>Try it against your usual group chat. Did more people return to check their hunch? Drop the envelope if it adds work without getting anyone back to the table.</p></details>
+</section>
 <section class="wrap" id="install">
 <div><span class="eyebrow">Codex skill · v0.4.0</span>
 <h2>Get Incursion</h2>
@@ -110,7 +127,7 @@ label{margin-bottom:6px}
 <div><blockquote><code>$incursion My app saves recipes. I have 300 of them and still cook the same four meals. What would you change?</code></blockquote>
 <p>One thought is enough. Incursion can find the second ingredient. Bring your own references if you already have a combination in mind.</p></div>
 </section>
-<aside class="wrap more"><p>Start with one idea to try. Ask for a design, architecture or build plan when you’re ready. Implementation requires an explicit request.</p><a href="https://github.com/jongos/Incursion/blob/main/tests/blind.md">See the blind comparisons ↗</a></aside>
+<aside class="wrap more"><p>The latest preview led the blind vote but missed our clarity target. The download above stays on the stable version. <a href="https://github.com/jongos/Incursion/blob/main/tests/next/README.md">Read the preview results ↗</a></p><a href="https://github.com/jongos/Incursion/blob/main/tests/blind.md">See the blind comparisons ↗</a><a href="https://github.com/jongos/Incursion/blob/main/ROADMAP.md">Roadmap ↗</a></aside>
 </main>
 <footer><span>Incursion · Jon Gosier</span><a href="https://github.com/jongos/Incursion/blob/main/LICENSE">Apache 2.0</a><a href="https://github.com/jongos/Hex-Men">Explore Hex Men ↗</a></footer>
 <script>

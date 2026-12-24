@@ -1,5 +1,7 @@
 # Blind comparison
 
+[Four-way preview evaluation](next/README.md) · The historical three-way protocol and results follow.
+
 Eight different briefs per condition, one response per brief. Each condition uses a fresh Codex context, the same ordered batch, no web or outside material, no attribution and a target of at most 95 words per answer. Honor any tighter user format.
 
 - Standard Codex receives only the prompts and common instructions.

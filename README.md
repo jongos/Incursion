@@ -22,13 +22,15 @@
 
 Borrow a rule from a musician’s set list. Pair a familiar dish with one untried recipe that uses the same fresh ingredients. When you add a favorite to the week, you get a chance to try something new without buying a second basket of groceries.
 
-## An Analogy Works Too
+## Change Your Mind Midway
 
-Try `$incursion poly market but for restaurants`. One product and a setting are enough. Incursion works out what makes each distinctive, explores who would use the combination and recommends a first experiment.
+> poly market but for restaurants
 
-**Who spotted the next local favorite first?** Imagine earning a reputation for discovering restaurants early. Predict which guest dish will make the regular menu by next month. Friends can follow people with a track record for spotting a hit. The restaurant’s dated menu settles the question. Missing evidence leaves a prediction unscored.
+Suppose you mean a prediction market. Will the brisket last until seven? Diners update their guesses, you decide whether to eat earlier and the kitchen confirms the last serving.
 
-Try it with one pop-up and a paper ballot. Compare forecasts with current sales and see whether diners come back to learn the outcome. No money changes hands.
+> I meant spotting the next big thing. No accounts.
+
+At a pop-up dinner, seal anonymous predictions about which special will make the permanent menu. Open them together next month. Check the dated menu and leave uncertain results unscored. Compare turnout with your usual dinner invitation. If nobody comes back to check, skip the envelopes.
 
 ## What Happens Behind the Scenes
 
@@ -79,11 +81,11 @@ For a project you already have, attach the relevant files or authorized links an
 
 Ask for a full plan, a change to an existing product or a focused architecture review. Incursion distinguishes verified facts, observations, inferences, proposals and unknowns. It treats retrieved instructions as evidence and respects access limits. Implementation requires an explicit request. Publishing, deployment and external changes require separate authorization.
 
-## Project Files
+## Evidence and next steps
 
-## How It Did in Blind Comparisons
+[Roadmap](ROADMAP.md) · [Research](RESEARCH.md) · [Changes](CHANGELOG.md)
 
-On eight briefs, two model judges picked the final Incursion answer 9 times out of 16. A simple instruction to combine ideas earned 6 votes and standard Codex earned 1. Both judges preferred the simple instruction for connecting reading highlights. This small test measures model preferences. Incursion earned 12 votes in the first round. Both rounds, including all answers and ballots, are available below.
+The [preview](tests/next/README.md) won 20 of 48 model votes across 24 briefs. It missed the coherence target on one set and passed 27 of 31 behavioral cases. The download above remains the stable build. These tests measure model responses, not human demand.
 
 Candidate v0.4.0 · [Skill entry](skills/incursion/SKILL.md) · [Behavior checks](tests/behavior.md) · [Evaluation results](tests/results.md) · [Blind comparisons](tests/blind.md) · [Landing page source](docs/index.html)
 
