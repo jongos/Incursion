@@ -96,3 +96,7 @@ The final command compares the ZIP and checksum in downloads against the current
 Review the behavioral scenarios separately before publishing. Offline checks verify the package and link targets. They cannot establish usability, remote availability or live performance.
 
 The entry is limited to 4 KiB, each reference to 6 KiB, the installed text to 32 KiB and the ZIP to 24 KiB. Measure UTF-8 with LF line endings.
+
+## License
+
+Incursion is licensed under the [Apache License 2.0](LICENSE).

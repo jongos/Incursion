@@ -23,7 +23,7 @@ class Checks(unittest.TestCase):
         for name in ("docs/index.html", f"downloads/{archive}", f"downloads/{archive}.sha256",
                      "README.md", "RESEARCH.md", "tests/behavior.md", "tests/results.md", "tests/blind.md", "tests/briefs.txt",
                      "tests/comparison/packet0.json", "tests/retest/packet0.json", "tests/retest/votes0.json", "tests/fixture/index.html",
-                     "VERSION", "CHANGELOG.md"):
+                     "VERSION", "CHANGELOG.md", "LICENSE"):
             target = self.root / name
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_bytes((ROOT / name).read_bytes())
