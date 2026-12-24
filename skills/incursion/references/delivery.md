@@ -1,5 +1,7 @@
 # Delivery by mode
 
+For a full plan trace one distinctive decision using the same IDs throughout. Walk a fictional record from the matrix through keyboard and touch actions on mobile and desktop to its authorized operation, state, peak cost and receipt. Race two claims, lose a reply, revoke access, then roll back. Show what the person sees and what persists after each step. Distinguish a rehearsal from executed tests.
+
 For a new product define the smallest end-to-end task that tests the synthesis. Name excluded jobs and the evidence that would justify expanding. For architecture-only work focus the matrix on operations and ownership, then give alternatives, contracts, failure traces and budgets.
 
 For evolution profile the target separately. Record current paths, saved state, deep links, consumers, integrations and permissions. Compare keeping, adapting and replacing. Map old to new IDs and states. Plan compatibility, bounded migration, reconciliation counts and exceptions, staged rollout, support, rollback and restore rehearsal. Keep the current path where coverage is uncertain. A UI flag cannot restore rewritten data. Specify the rollback trigger, responsible role, previous working path and how to reconcile writes made since rollout. Test an interrupted migration or rollback with representative old and new records.

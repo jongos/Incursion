@@ -6,7 +6,7 @@
 
 **Incursion is a Codex skill for combining ideas.** Bring a problem, a product or half a thought. If you only have one ingredient, Incursion looks for a second one in another world.
 
-[Visit the landing page](https://jongos.github.io/Incursion/) · [Download the skill ZIP](https://raw.githubusercontent.com/jongos/Incursion/main/downloads/incursion-v0.4.0.zip) · [Explore Hex Men](https://github.com/jongos/Hex-Men)
+[Visit the landing page](https://jongos.github.io/Incursion/) · [Download the skill ZIP](https://raw.githubusercontent.com/jongos/Incursion/main/downloads/incursion-v0.5.0.zip) · [Explore Hex Men](https://github.com/jongos/Hex-Men)
 
 ## What Comes Out of a Collision?
 
@@ -46,7 +46,7 @@ It favors an idea you can explain in a sentence, try cheaply and still value the
 
 Already have Incursion? Save any local changes outside the skills folder before updating. Keep the previous folder as a backup until the new version works. If you use a skill manager, update through that manager.
 
-1. Download the ZIP above and check its [SHA-256 checksum](https://github.com/jongos/Incursion/blob/main/downloads/incursion-v0.4.0.zip.sha256).
+1. Download the ZIP above and check its [SHA-256 checksum](https://github.com/jongos/Incursion/blob/main/downloads/incursion-v0.5.0.zip.sha256).
 2. Extract the ZIP. Copy the entire `incursion` folder into `.agents/skills` under **your home folder** or **your project root**. Create the parent folders if needed. Choose one location.
 3. Check for `.agents/skills/incursion/SKILL.md` under the chosen root, then restart Codex. If an update fails, restore your backup and restart.
 
@@ -85,9 +85,9 @@ Ask for a full plan, a change to an existing product or a focused architecture r
 
 [Roadmap](ROADMAP.md) · [Research](RESEARCH.md) · [Changes](CHANGELOG.md)
 
-The [preview](tests/next/README.md) won 20 of 48 model votes across 24 briefs. It missed the coherence target on one set and passed 27 of 31 behavioral cases. The download above remains the stable build. These tests measure model responses, not human demand.
+The [preview](tests/next/README.md) won 20 of 48 model votes across 24 briefs. It missed the coherence target on one set and passed 27 of 31 behavioral cases. This branch contains the evaluation build. Use main for the stable build. These tests measure model responses, not human demand.
 
-Candidate v0.4.0 · [Skill entry](skills/incursion/SKILL.md) · [Behavior checks](tests/behavior.md) · [Evaluation results](tests/results.md) · [Blind comparisons](tests/blind.md) · [Landing page source](docs/index.html)
+Candidate v0.5.0 · [Skill entry](skills/incursion/SKILL.md) · [Behavior checks](tests/behavior.md) · [Evaluation results](tests/results.md) · [Blind comparisons](tests/blind.md) · [Landing page source](docs/index.html)
 
 ## Maintainer Checks
 
