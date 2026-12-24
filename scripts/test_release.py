@@ -61,6 +61,12 @@ class Checks(unittest.TestCase):
         self.mutate("docs/index.html", 'srcset="mobile.webp"', 'srcset="lost.webp"')
         self.assertRaisesRegex(ValueError, "Missing or oversized page art", filename, self.root)
 
+    def test_portable_install_docs(self):
+        for name in ("README.md", "docs/index.html"):
+            text = (self.root / name).read_text(encoding="utf8")
+            self.assertIn(".agents/skills", text)
+            self.assertNotIn(".codex/skills", text.lower().replace("\\", "/"))
+
     def test_visible_tagline(self):
         self.mutate("docs/index.html", ">Where Worlds Collide<", ">Compare apps<")
         self.assertRaisesRegex(ValueError, "Tagline drift", filename, self.root)

@@ -45,8 +45,10 @@ It favors an idea you can explain in a sentence, try cheaply and still value the
 Already have Incursion? Save any local changes outside the skills folder before updating. Keep the previous folder as a backup until the new version works. If you use a skill manager, update through that manager.
 
 1. Download the ZIP above and check its [SHA-256 checksum](https://github.com/jongos/Incursion/blob/main/downloads/incursion-v0.4.0.zip.sha256).
-2. Extract the ZIP into `~/.codex/skills/` or copy the complete `skills/incursion` folder from this repository. Check for `~/.codex/skills/incursion/SKILL.md`. If you see two nested incursion folders, move the inner one up a level.
-3. Restart Codex and try the prompt below. If the update fails, restore your saved folder and restart Codex.
+2. Extract the ZIP. Copy the entire `incursion` folder into `.agents/skills` under **your home folder** or **your project root**. Create the parent folders if needed. Choose one location.
+3. Check for `.agents/skills/incursion/SKILL.md` under the chosen root, then restart Codex. If an update fails, restore your backup and restart.
+
+Prefer the [Hex-Men installer](https://github.com/jongos/Hex-Men/blob/main/INSTALL.md)? Run `npx github:jongos/Hex-Men install incursion`. Use the same method for updates.
 
 The skill works independently. No companion skills, services or Python runtime are required for use.
 
