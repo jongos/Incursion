@@ -20,7 +20,7 @@ class Checks(unittest.TestCase):
         (self.root / "docs").mkdir()
         (self.root / "downloads").mkdir()
         archive = filename(ROOT)
-        for name in ("docs/index.html", f"downloads/{archive}", f"downloads/{archive}.sha256",
+        for name in ("docs/index.html", "docs/worlds.webp", "docs/mobile.webp", "docs/incursion.svg", f"downloads/{archive}", f"downloads/{archive}.sha256",
                      "README.md", "RESEARCH.md", "tests/behavior.md", "tests/results.md", "tests/blind.md", "tests/briefs.txt",
                      "tests/comparison/packet0.json", "tests/retest/packet0.json", "tests/retest/votes0.json", "tests/fixture/index.html",
                      "VERSION", "CHANGELOG.md", "LICENSE"):
@@ -56,6 +56,10 @@ class Checks(unittest.TestCase):
     def test_comparison_link(self):
         self.mutate("docs/index.html", "tests/blind.md", "tests/missing.md")
         self.assertRaisesRegex(ValueError, "Comparison destination", filename, self.root)
+
+    def test_missing_art(self):
+        self.mutate("docs/index.html", 'srcset="mobile.webp"', 'srcset="lost.webp"')
+        self.assertRaisesRegex(ValueError, "Missing or oversized page art", filename, self.root)
 
     def test_visible_tagline(self):
         self.mutate("docs/index.html", ">Where Worlds Collide<", ">Compare apps<")

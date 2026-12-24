@@ -46,6 +46,12 @@ def check_links(root, intro, name):
     page = LandingPage()
     page.feed(read(root / "docs/index.html", 24576))
     page.close()
+    markup = read(root / "docs/index.html", 24576)
+    for asset in ("worlds.webp", "mobile.webp", "incursion.svg"):
+        file = root / "docs" / asset
+        require(file.is_file() and not file.is_symlink() and 0 < file.stat().st_size <= 256 * 1024
+                and f'="{asset}"' in markup, "Missing or oversized page art")
+    require("](docs/worlds.webp)" in intro, "Missing README art")
     tagline = "Where Worlds Collide"
     require(f"## {tagline}" in intro and tagline in page.text
             and f"**{tagline}**" in read(root / "skills/incursion/SKILL.md", 4096),

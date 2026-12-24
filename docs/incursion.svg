@@ -1,0 +1,13 @@
+<svg viewBox="-3 -3 720 112" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Incursion">
+<defs><linearGradient id="s" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".38" stop-color="#d4e4dd"/><stop offset=".52" stop-color="#95b4a7"/><stop offset=".55" stop-color="#849e93"/><stop offset="1" stop-color="#f6fff4"/></linearGradient>
+<linearGradient id="e" x2="0" y2="1"><stop stop-color="#fefff9"/><stop offset=".47" stop-color="#607a72"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#436256"/></linearGradient>
+<path id="n" d="M0 100V0H16L50 61V0H66V100H50L16 39V100Z"/>
+<g id="word"><path d="M0 100V0H19V100Z"/><use href="#n" x="43"/>
+<path transform="translate(132)" d="M65 0L58 16H23L18 21V79L23 84H65L58 100H13L0 87V13L13 0Z"/>
+<path transform="translate(218)" d="M0 0H18V78L24 84H43L49 78V0H67V86L53 100H14L0 86Z"/>
+<path transform="translate(309)" fill-rule="evenodd" d="M0 100V0H53L67 14V46L54 59L74 100H54L34 61H18V100ZM18 16V45H44L49 40V21L44 16Z"/>
+<path transform="translate(400)" d="M65 0L58 16H22L18 20V33L65 55V87L52 100H0L7 84H43L47 80V66L0 44V13L13 0Z"/>
+<path d="M488 0H507V100H488Z"/>
+<path fill-rule="evenodd" transform="translate(531)" d="M0 14L14 0H56L70 14V86L56 100H14L0 86ZM18 22V78L24 84H46L52 78V22L46 16H24Z"/>
+<use href="#n" x="625"/></g></defs>
+<g transform="scale(1.032 1)" stroke-width="1.4"><use href="#word" y="5" fill="#18332c" stroke="#031815"/><use href="#word" fill="url(#s)" stroke="url(#e)"/></g></svg>

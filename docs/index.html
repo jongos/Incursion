@@ -1,46 +1,144 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Incursion · Where Worlds Collide | Codex Skill</title>
-<meta name="description" content="Blend disparate ideas, features and workflows into one original interaction. See how each ingredient changes what the others can do.">
+<meta name="description" content="Bring a half-formed thought, an existing product or a handful of references. Incursion combines ideas from different worlds into one practical concept you can try.">
+<meta property="og:image" content="https://jongos.github.io/Incursion/worlds.webp">
 <style>
-*{box-sizing:border-box}body{margin:0 auto;width:90%;max-width:1200px;background:#f9f6ec;color:#181925;font:18px/1.55 Arial,sans-serif}
-header,footer,nav,.actions{display:flex;align-items:center;gap:1.4em;flex-wrap:wrap}
-header,footer{justify-content:space-between;padding:22px 0;font-weight:700;font-size:16px}
-header{border-bottom:1px solid}a{color:inherit;text-underline-offset:.25em}a:hover{color:#153fbe}a:focus-visible{outline:3px solid #153fbe;outline-offset:5px}
-section{display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center;padding:6vw 0;border-bottom:1px solid}
-img{width:100%;display:block}h1,h2{letter-spacing:-.065em;line-height:1;margin:.14em 0 .25em}h1{color:#153fbe;font-size:clamp(56px,10vw,134px)}h2{font:normal clamp(38px,4.6vw,64px)/1.03 Georgia,serif;letter-spacing:-.045em}
-small{font:bold 14px/1.4 monospace;letter-spacing:.08em;color:#153fbe;text-transform:uppercase}
-code{overflow-wrap:anywhere}p{max-width:48ch}.lead{font:italic clamp(27px,3.5vw,49px)/1.1 Georgia,serif;letter-spacing:-.045em;margin:.45em 0 .7em}.actions{margin-top:32px;font:bold 16px Arial}.button{background:#153fbe;color:white;text-decoration:none;padding:17px 24px}.button:hover{background:#181925;color:white}
-blockquote{margin:0;background:#181925;color:#fff;padding:6%;font:18px/1.5 monospace;overflow-wrap:anywhere}
-@media(max-width:760px){section{display:block;padding:44px 0}img{max-width:360px;margin:36px auto 0}header,nav,.actions{gap:16px}h1{font-size:19vw}header{font-size:14px}blockquote{margin-top:26px;font-size:16px}h2{margin-bottom:22px}}
+*{box-sizing:border-box}
+:root{color-scheme:dark;--gold:#ffd294;--mint:#8ee3c0;--rule:#30403d}
+body{margin:0;background:#030809;color:#f2f5ee;font:18px/1.6 Arial,sans-serif}
+a{color:inherit;text-underline-offset:5px}
+a:hover{color:var(--gold)}
+:focus-visible{outline:3px solid white;outline-offset:5px}
+header,footer,nav,.actions{display:flex;align-items:center;gap:clamp(18px,3vw,44px)}
+header,footer{justify-content:space-between;font-size:15px}
+header{position:absolute;inset:0 0 auto;z-index:1;padding:24px 5% 36px;background:linear-gradient(#020607ee,#020607a8 63%,transparent)}
+header a,.actions a{text-decoration:none;font-weight:600}
+.brand{display:flex;align-items:center;gap:10px;letter-spacing:.14em;text-transform:uppercase;font-size:14px}
+.hero{position:relative;isolation:isolate;text-align:center;padding:clamp(310px,28vw,525px) 4% clamp(76px,8vw,128px)}
+.sky{position:absolute;z-index:-2;top:0;left:0;width:100%;height:clamp(560px,48vw,895px);object-fit:cover;object-position:50% 58%}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(transparent 32%,#03080999 52%,#030809 78%)}
+h1{margin:0 auto;width:min(73vw,1100px);filter:drop-shadow(0 5px 12px #000)}
+h1 img{display:block;width:100%}
+.tag{font:normal clamp(17px,2vw,32px)/1.3 Georgia,serif;text-transform:uppercase;letter-spacing:.34em;padding-left:.34em;color:var(--gold);margin:1em auto;text-shadow:0 2px 10px #000}
+.intro{margin:26px auto 32px;max-width:49ch;font-size:clamp(17px,1.45vw,22px);color:#d5dedc;text-wrap:balance}
+.actions{justify-content:center;gap:26px;font-size:16px;flex-wrap:wrap}
+.button{display:inline-flex;align-items:center;justify-content:center;padding:15px 26px;gap:1.4em;color:#061714;background:var(--mint);clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px)}
+.button:hover,.button:focus-visible{background:var(--gold);color:#0d100c}
+.button:focus-visible{clip-path:none}
+@media(max-width:720px){
+header{font-size:14px;padding:18px 5% 32px}.brand{font-size:12px;gap:7px}
+.hero{padding:clamp(255px,56vw,330px) 5% 66px}
+.sky{height:clamp(405px,90vw,558px);object-position:50% 50%}
+h1{width:90vw}.tag{letter-spacing:.2em;font-size:clamp(14px,3.75vw,20px)}
+.actions{gap:20px;font-size:15px}.button{padding:13px 18px;gap:.8em}
+.intro{margin:22px auto 27px}.hero:before{background:linear-gradient(transparent 31%,#030809 70%)}
+}
+.wrap,footer{width:min(1100px,90%);margin:auto}
+.wrap{padding:clamp(56px,7vw,108px) 0;border-top:1px solid var(--rule)}
+h2,h3{font:normal clamp(38px,5vw,70px)/1.07 Georgia,serif;letter-spacing:-.045em;text-wrap:balance;margin:0}
+h3{font-size:clamp(30px,3vw,46px);letter-spacing:-.03em}
+p{max-width:56ch}
+.wrap p{color:#c4ceca}
+.eyebrow,label{display:block;font:600 13px/1.5 monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--mint);margin-bottom:1em}
+#example{text-align:center}
+#example p{margin:20px auto}
+#example .eyebrow{color:var(--gold)}
+.pickers{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;max-width:780px;margin:42px auto 32px;gap:24px}
+[hidden]{display:none}
+select{appearance:none;width:100%;min-height:64px;border:1px solid #598674;border-radius:0;padding:14px 48px 14px 22px;color:var(--mint);background:#0d1d1b;font:600 clamp(17px,2vw,22px) Arial,sans-serif;cursor:pointer}
+select:hover{border-color:currentColor}
+.choice{position:relative;min-width:0}
+.choice:after{content:"";position:absolute;pointer-events:none;width:8px;height:8px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg);bottom:30px;right:23px}
+#second{color:var(--gold);border-color:#957148;background:#1c1610}
+.choice:last-child label{color:var(--gold)}
+.cross{font:36px Georgia;margin-top:32px}
+.answer{padding:32px 0 16px;background:radial-gradient(ellipse at 50% 0,#19362c77,transparent 68%)}
+.answer p{min-height:5em}
+#example a,.more a{font-size:16px}
+#install{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:7%}
+#install .actions{justify-content:start}
+code{overflow-wrap:anywhere;color:var(--mint);font-size:.96em}
+blockquote{margin:0;padding:28px;border-left:2px solid var(--gold);background:#101716}
+blockquote code{color:#fff1d5;line-height:1.65}
+.more{display:flex;justify-content:space-between;align-items:center;padding:38px 0;gap:20px;flex-wrap:wrap}
+.more p{margin:0;max-width:48ch}
+footer{padding:32px 0;border-top:1px solid var(--rule);color:#c4ceca;flex-wrap:wrap}
+@media(max-width:760px){
+#install{display:block}blockquote{margin-top:38px}
+.pickers{max-width:430px;display:flex;flex-direction:column;gap:12px;margin:28px auto}
+.choice{width:100%}.cross{line-height:1;margin:0;font-size:26px}
+label{margin-bottom:6px}
+.answer p{min-height:0}
+}
+@media(max-width:380px){.hero .actions{gap:12px}.button{padding:13px 14px}.brand{letter-spacing:.07em}}
+@media print{body,.wrap p,code,blockquote code,.intro,.tag,footer{background:white;color:black}
+.sky,nav,.hero:before,.actions,.pickers{display:none}header{position:static;background:none}
+.hero,.wrap{padding:24px 0;break-inside:avoid}h1{filter:none}blockquote{background:none}
+}
 </style></head><body>
-<header><a href="https://jongos.github.io/Hex-Men/">Hex Men</a><nav><a href="#example">Example</a><a href="https://github.com/jongos/Incursion">GitHub ↗</a></nav></header>
+<header><a class="brand" href="https://jongos.github.io/Hex-Men/"><svg width="34" height="30" viewBox="0 0 36 30" fill="none" stroke-width="2" aria-hidden="true"><circle cx="12" cy="17" r="10" stroke="#8ee3c0"/><circle cx="24" cy="13" r="10" stroke="#ffd294"/></svg>Hex Men</a><nav><a href="#example">Examples</a><a href="https://github.com/jongos/Incursion">GitHub ↗</a></nav></header>
 <main>
-<section><div><small>A Codex skill for combining ideas</small>
-<h1>Incursion</h1>
-<p class="lead">Where Worlds Collide</p>
-<p>Bring half a thought. Incursion finds a useful idea from another world and shows you what the two can do together.</p>
-<div class="actions"><a class="button" href="#install">Get Incursion ↓</a><a href="#example">See an Example</a></div></div>
-<img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MDAgNDgwIiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjIuNSI+PGVsbGlwc2UgY3g9IjE5MyIgY3k9IjE5MSIgcng9IjE3OCIgcnk9Ijc1IiBzdHJva2U9IiMxNjQ1Y2MiIHRyYW5zZm9ybT0icm90YXRlKDAgMTkzIDE5MSkiLz48ZWxsaXBzZSBjeD0iMTkzIiBjeT0iMTkxIiByeD0iMTc4IiByeT0iNzUiIHN0cm9rZT0iIzE2NDVjYyIgdHJhbnNmb3JtPSJyb3RhdGUoNSAxOTMgMTkxKSIvPjxlbGxpcHNlIGN4PSIxOTMiIGN5PSIxOTEiIHJ4PSIxNzgiIHJ5PSI3NSIgc3Ryb2tlPSIjMTY0NWNjIiB0cmFuc2Zvcm09InJvdGF0ZSgxMCAxOTMgMTkxKSIvPjxlbGxpcHNlIGN4PSIxOTMiIGN5PSIxOTEiIHJ4PSIxNzgiIHJ5PSI3NSIgc3Ryb2tlPSIjMTY0NWNjIiB0cmFuc2Zvcm09InJvdGF0ZSgxNSAxOTMgMTkxKSIvPjxlbGxpcHNlIGN4PSIxOTMiIGN5PSIxOTEiIHJ4PSIxNzgiIHJ5PSI3NSIgc3Ryb2tlPSIjMTY0NWNjIiB0cmFuc2Zvcm09InJvdGF0ZSgyMCAxOTMgMTkxKSIvPjxlbGxpcHNlIGN4PSIxOTMiIGN5PSIxOTEiIHJ4PSIxNzgiIHJ5PSI3NSIgc3Ryb2tlPSIjMTY0NWNjIiB0cmFuc2Zvcm09InJvdGF0ZSgyNSAxOTMgMTkxKSIvPjxlbGxpcHNlIGN4PSIxOTMiIGN5PSIxOTEiIHJ4PSIxNzgiIHJ5PSI3NSIgc3Ryb2tlPSIjMTY0NWNjIiB0cmFuc2Zvcm09InJvdGF0ZSgzMCAxOTMgMTkxKSIvPjxlbGxpcHNlIGN4PSIxOTMiIGN5PSIxOTEiIHJ4PSIxNzgiIHJ5PSI3NSIgc3Ryb2tlPSIjMTY0NWNjIiB0cmFuc2Zvcm09InJvdGF0ZSgzNSAxOTMgMTkxKSIvPjxlbGxpcHNlIGN4PSIxOTMiIGN5PSIxOTEiIHJ4PSIxNzgiIHJ5PSI3NSIgc3Ryb2tlPSIjMTY0NWNjIiB0cmFuc2Zvcm09InJvdGF0ZSg0MCAxOTMgMTkxKSIvPjxlbGxpcHNlIGN4PSIxOTMiIGN5PSIxOTEiIHJ4PSIxNzgiIHJ5PSI3NSIgc3Ryb2tlPSIjMTY0NWNjIiB0cmFuc2Zvcm09InJvdGF0ZSg0NSAxOTMgMTkxKSIvPjxlbGxpcHNlIGN4PSIxOTMiIGN5PSIxOTEiIHJ4PSIxNzgiIHJ5PSI3NSIgc3Ryb2tlPSIjMTY0NWNjIiB0cmFuc2Zvcm09InJvdGF0ZSg1MCAxOTMgMTkxKSIvPjxlbGxpcHNlIGN4PSIxOTMiIGN5PSIxOTEiIHJ4PSIxNzgiIHJ5PSI3NSIgc3Ryb2tlPSIjMTY0NWNjIiB0cmFuc2Zvcm09InJvdGF0ZSg1NSAxOTMgMTkxKSIvPjxlbGxpcHNlIGN4PSIxOTMiIGN5PSIxOTEiIHJ4PSIxNzgiIHJ5PSI3NSIgc3Ryb2tlPSIjMTY0NWNjIiB0cmFuc2Zvcm09InJvdGF0ZSg2MCAxOTMgMTkxKSIvPjxlbGxpcHNlIGN4PSIxOTMiIGN5PSIxOTEiIHJ4PSIxNzgiIHJ5PSI3NSIgc3Ryb2tlPSIjMTY0NWNjIiB0cmFuc2Zvcm09InJvdGF0ZSg2NSAxOTMgMTkxKSIvPjxlbGxpcHNlIGN4PSIxOTMiIGN5PSIxOTEiIHJ4PSIxNzgiIHJ5PSI3NSIgc3Ryb2tlPSIjMTY0NWNjIiB0cmFuc2Zvcm09InJvdGF0ZSg3MCAxOTMgMTkxKSIvPjxlbGxpcHNlIGN4PSIxOTMiIGN5PSIxOTEiIHJ4PSIxNzgiIHJ5PSI3NSIgc3Ryb2tlPSIjMTY0NWNjIiB0cmFuc2Zvcm09InJvdGF0ZSg3NSAxOTMgMTkxKSIvPjxlbGxpcHNlIGN4PSIxOTMiIGN5PSIxOTEiIHJ4PSIxNzgiIHJ5PSI3NSIgc3Ryb2tlPSIjMTY0NWNjIiB0cmFuc2Zvcm09InJvdGF0ZSg4MCAxOTMgMTkxKSIvPjxlbGxpcHNlIGN4PSIxOTMiIGN5PSIxOTEiIHJ4PSIxNzgiIHJ5PSI3NSIgc3Ryb2tlPSIjMTY0NWNjIiB0cmFuc2Zvcm09InJvdGF0ZSg4NSAxOTMgMTkxKSIvPjxlbGxpcHNlIGN4PSIxOTMiIGN5PSIxOTEiIHJ4PSIxNzgiIHJ5PSI3NSIgc3Ryb2tlPSIjMTY0NWNjIiB0cmFuc2Zvcm09InJvdGF0ZSg5MCAxOTMgMTkxKSIvPjxlbGxpcHNlIGN4PSIxOTMiIGN5PSIxOTEiIHJ4PSIxNzgiIHJ5PSI3NSIgc3Ryb2tlPSIjMTY0NWNjIiB0cmFuc2Zvcm09InJvdGF0ZSg5NSAxOTMgMTkxKSIvPjxlbGxpcHNlIGN4PSIxOTMiIGN5PSIxOTEiIHJ4PSIxNzgiIHJ5PSI3NSIgc3Ryb2tlPSIjMTY0NWNjIiB0cmFuc2Zvcm09InJvdGF0ZSgxMDAgMTkzIDE5MSkiLz48ZWxsaXBzZSBjeD0iMTkzIiBjeT0iMTkxIiByeD0iMTc4IiByeT0iNzUiIHN0cm9rZT0iIzE2NDVjYyIgdHJhbnNmb3JtPSJyb3RhdGUoMTA1IDE5MyAxOTEpIi8+PGVsbGlwc2UgY3g9IjE5MyIgY3k9IjE5MSIgcng9IjE3OCIgcnk9Ijc1IiBzdHJva2U9IiMxNjQ1Y2MiIHRyYW5zZm9ybT0icm90YXRlKDExMCAxOTMgMTkxKSIvPjxlbGxpcHNlIGN4PSIxOTMiIGN5PSIxOTEiIHJ4PSIxNzgiIHJ5PSI3NSIgc3Ryb2tlPSIjMTY0NWNjIiB0cmFuc2Zvcm09InJvdGF0ZSgxMTUgMTkzIDE5MSkiLz48ZWxsaXBzZSBjeD0iMTkzIiBjeT0iMTkxIiByeD0iMTc4IiByeT0iNzUiIHN0cm9rZT0iIzE2NDVjYyIgdHJhbnNmb3JtPSJyb3RhdGUoMTIwIDE5MyAxOTEpIi8+PGVsbGlwc2UgY3g9IjE5MyIgY3k9IjE5MSIgcng9IjE3OCIgcnk9Ijc1IiBzdHJva2U9IiMxNjQ1Y2MiIHRyYW5zZm9ybT0icm90YXRlKDEyNSAxOTMgMTkxKSIvPjxlbGxpcHNlIGN4PSIxOTMiIGN5PSIxOTEiIHJ4PSIxNzgiIHJ5PSI3NSIgc3Ryb2tlPSIjMTY0NWNjIiB0cmFuc2Zvcm09InJvdGF0ZSgxMzAgMTkzIDE5MSkiLz48ZWxsaXBzZSBjeD0iMTkzIiBjeT0iMTkxIiByeD0iMTc4IiByeT0iNzUiIHN0cm9rZT0iIzE2NDVjYyIgdHJhbnNmb3JtPSJyb3RhdGUoMTM1IDE5MyAxOTEpIi8+PGVsbGlwc2UgY3g9IjE5MyIgY3k9IjE5MSIgcng9IjE3OCIgcnk9Ijc1IiBzdHJva2U9IiMxNjQ1Y2MiIHRyYW5zZm9ybT0icm90YXRlKDE0MCAxOTMgMTkxKSIvPjxlbGxpcHNlIGN4PSIxOTMiIGN5PSIxOTEiIHJ4PSIxNzgiIHJ5PSI3NSIgc3Ryb2tlPSIjMTY0NWNjIiB0cmFuc2Zvcm09InJvdGF0ZSgxNDUgMTkzIDE5MSkiLz48ZWxsaXBzZSBjeD0iMTkzIiBjeT0iMTkxIiByeD0iMTc4IiByeT0iNzUiIHN0cm9rZT0iIzE2NDVjYyIgdHJhbnNmb3JtPSJyb3RhdGUoMTUwIDE5MyAxOTEpIi8+PGVsbGlwc2UgY3g9IjE5MyIgY3k9IjE5MSIgcng9IjE3OCIgcnk9Ijc1IiBzdHJva2U9IiMxNjQ1Y2MiIHRyYW5zZm9ybT0icm90YXRlKDE1NSAxOTMgMTkxKSIvPjxlbGxpcHNlIGN4PSIxOTMiIGN5PSIxOTEiIHJ4PSIxNzgiIHJ5PSI3NSIgc3Ryb2tlPSIjMTY0NWNjIiB0cmFuc2Zvcm09InJvdGF0ZSgxNjAgMTkzIDE5MSkiLz48ZWxsaXBzZSBjeD0iMTkzIiBjeT0iMTkxIiByeD0iMTc4IiByeT0iNzUiIHN0cm9rZT0iIzE2NDVjYyIgdHJhbnNmb3JtPSJyb3RhdGUoMTY1IDE5MyAxOTEpIi8+PGVsbGlwc2UgY3g9IjE5MyIgY3k9IjE5MSIgcng9IjE3OCIgcnk9Ijc1IiBzdHJva2U9IiMxNjQ1Y2MiIHRyYW5zZm9ybT0icm90YXRlKDE3MCAxOTMgMTkxKSIvPjxlbGxpcHNlIGN4PSIxOTMiIGN5PSIxOTEiIHJ4PSIxNzgiIHJ5PSI3NSIgc3Ryb2tlPSIjMTY0NWNjIiB0cmFuc2Zvcm09InJvdGF0ZSgxNzUgMTkzIDE5MSkiLz48ZWxsaXBzZSBjeD0iMzA3IiBjeT0iMjg5IiByeD0iMTc4IiByeT0iNzUiIHN0cm9rZT0iI2VjNDEyMiIgdHJhbnNmb3JtPSJyb3RhdGUoMCAzMDcgMjg5KSIvPjxlbGxpcHNlIGN4PSIzMDciIGN5PSIyODkiIHJ4PSIxNzgiIHJ5PSI3NSIgc3Ryb2tlPSIjZWM0MTIyIiB0cmFuc2Zvcm09InJvdGF0ZSg1IDMwNyAyODkpIi8+PGVsbGlwc2UgY3g9IjMwNyIgY3k9IjI4OSIgcng9IjE3OCIgcnk9Ijc1IiBzdHJva2U9IiNlYzQxMjIiIHRyYW5zZm9ybT0icm90YXRlKDEwIDMwNyAyODkpIi8+PGVsbGlwc2UgY3g9IjMwNyIgY3k9IjI4OSIgcng9IjE3OCIgcnk9Ijc1IiBzdHJva2U9IiNlYzQxMjIiIHRyYW5zZm9ybT0icm90YXRlKDE1IDMwNyAyODkpIi8+PGVsbGlwc2UgY3g9IjMwNyIgY3k9IjI4OSIgcng9IjE3OCIgcnk9Ijc1IiBzdHJva2U9IiNlYzQxMjIiIHRyYW5zZm9ybT0icm90YXRlKDIwIDMwNyAyODkpIi8+PGVsbGlwc2UgY3g9IjMwNyIgY3k9IjI4OSIgcng9IjE3OCIgcnk9Ijc1IiBzdHJva2U9IiNlYzQxMjIiIHRyYW5zZm9ybT0icm90YXRlKDI1IDMwNyAyODkpIi8+PGVsbGlwc2UgY3g9IjMwNyIgY3k9IjI4OSIgcng9IjE3OCIgcnk9Ijc1IiBzdHJva2U9IiNlYzQxMjIiIHRyYW5zZm9ybT0icm90YXRlKDMwIDMwNyAyODkpIi8+PGVsbGlwc2UgY3g9IjMwNyIgY3k9IjI4OSIgcng9IjE3OCIgcnk9Ijc1IiBzdHJva2U9IiNlYzQxMjIiIHRyYW5zZm9ybT0icm90YXRlKDM1IDMwNyAyODkpIi8+PGVsbGlwc2UgY3g9IjMwNyIgY3k9IjI4OSIgcng9IjE3OCIgcnk9Ijc1IiBzdHJva2U9IiNlYzQxMjIiIHRyYW5zZm9ybT0icm90YXRlKDQwIDMwNyAyODkpIi8+PGVsbGlwc2UgY3g9IjMwNyIgY3k9IjI4OSIgcng9IjE3OCIgcnk9Ijc1IiBzdHJva2U9IiNlYzQxMjIiIHRyYW5zZm9ybT0icm90YXRlKDQ1IDMwNyAyODkpIi8+PGVsbGlwc2UgY3g9IjMwNyIgY3k9IjI4OSIgcng9IjE3OCIgcnk9Ijc1IiBzdHJva2U9IiNlYzQxMjIiIHRyYW5zZm9ybT0icm90YXRlKDUwIDMwNyAyODkpIi8+PGVsbGlwc2UgY3g9IjMwNyIgY3k9IjI4OSIgcng9IjE3OCIgcnk9Ijc1IiBzdHJva2U9IiNlYzQxMjIiIHRyYW5zZm9ybT0icm90YXRlKDU1IDMwNyAyODkpIi8+PGVsbGlwc2UgY3g9IjMwNyIgY3k9IjI4OSIgcng9IjE3OCIgcnk9Ijc1IiBzdHJva2U9IiNlYzQxMjIiIHRyYW5zZm9ybT0icm90YXRlKDYwIDMwNyAyODkpIi8+PGVsbGlwc2UgY3g9IjMwNyIgY3k9IjI4OSIgcng9IjE3OCIgcnk9Ijc1IiBzdHJva2U9IiNlYzQxMjIiIHRyYW5zZm9ybT0icm90YXRlKDY1IDMwNyAyODkpIi8+PGVsbGlwc2UgY3g9IjMwNyIgY3k9IjI4OSIgcng9IjE3OCIgcnk9Ijc1IiBzdHJva2U9IiNlYzQxMjIiIHRyYW5zZm9ybT0icm90YXRlKDcwIDMwNyAyODkpIi8+PGVsbGlwc2UgY3g9IjMwNyIgY3k9IjI4OSIgcng9IjE3OCIgcnk9Ijc1IiBzdHJva2U9IiNlYzQxMjIiIHRyYW5zZm9ybT0icm90YXRlKDc1IDMwNyAyODkpIi8+PGVsbGlwc2UgY3g9IjMwNyIgY3k9IjI4OSIgcng9IjE3OCIgcnk9Ijc1IiBzdHJva2U9IiNlYzQxMjIiIHRyYW5zZm9ybT0icm90YXRlKDgwIDMwNyAyODkpIi8+PGVsbGlwc2UgY3g9IjMwNyIgY3k9IjI4OSIgcng9IjE3OCIgcnk9Ijc1IiBzdHJva2U9IiNlYzQxMjIiIHRyYW5zZm9ybT0icm90YXRlKDg1IDMwNyAyODkpIi8+PGVsbGlwc2UgY3g9IjMwNyIgY3k9IjI4OSIgcng9IjE3OCIgcnk9Ijc1IiBzdHJva2U9IiNlYzQxMjIiIHRyYW5zZm9ybT0icm90YXRlKDkwIDMwNyAyODkpIi8+PGVsbGlwc2UgY3g9IjMwNyIgY3k9IjI4OSIgcng9IjE3OCIgcnk9Ijc1IiBzdHJva2U9IiNlYzQxMjIiIHRyYW5zZm9ybT0icm90YXRlKDk1IDMwNyAyODkpIi8+PGVsbGlwc2UgY3g9IjMwNyIgY3k9IjI4OSIgcng9IjE3OCIgcnk9Ijc1IiBzdHJva2U9IiNlYzQxMjIiIHRyYW5zZm9ybT0icm90YXRlKDEwMCAzMDcgMjg5KSIvPjxlbGxpcHNlIGN4PSIzMDciIGN5PSIyODkiIHJ4PSIxNzgiIHJ5PSI3NSIgc3Ryb2tlPSIjZWM0MTIyIiB0cmFuc2Zvcm09InJvdGF0ZSgxMDUgMzA3IDI4OSkiLz48ZWxsaXBzZSBjeD0iMzA3IiBjeT0iMjg5IiByeD0iMTc4IiByeT0iNzUiIHN0cm9rZT0iI2VjNDEyMiIgdHJhbnNmb3JtPSJyb3RhdGUoMTEwIDMwNyAyODkpIi8+PGVsbGlwc2UgY3g9IjMwNyIgY3k9IjI4OSIgcng9IjE3OCIgcnk9Ijc1IiBzdHJva2U9IiNlYzQxMjIiIHRyYW5zZm9ybT0icm90YXRlKDExNSAzMDcgMjg5KSIvPjxlbGxpcHNlIGN4PSIzMDciIGN5PSIyODkiIHJ4PSIxNzgiIHJ5PSI3NSIgc3Ryb2tlPSIjZWM0MTIyIiB0cmFuc2Zvcm09InJvdGF0ZSgxMjAgMzA3IDI4OSkiLz48ZWxsaXBzZSBjeD0iMzA3IiBjeT0iMjg5IiByeD0iMTc4IiByeT0iNzUiIHN0cm9rZT0iI2VjNDEyMiIgdHJhbnNmb3JtPSJyb3RhdGUoMTI1IDMwNyAyODkpIi8+PGVsbGlwc2UgY3g9IjMwNyIgY3k9IjI4OSIgcng9IjE3OCIgcnk9Ijc1IiBzdHJva2U9IiNlYzQxMjIiIHRyYW5zZm9ybT0icm90YXRlKDEzMCAzMDcgMjg5KSIvPjxlbGxpcHNlIGN4PSIzMDciIGN5PSIyODkiIHJ4PSIxNzgiIHJ5PSI3NSIgc3Ryb2tlPSIjZWM0MTIyIiB0cmFuc2Zvcm09InJvdGF0ZSgxMzUgMzA3IDI4OSkiLz48ZWxsaXBzZSBjeD0iMzA3IiBjeT0iMjg5IiByeD0iMTc4IiByeT0iNzUiIHN0cm9rZT0iI2VjNDEyMiIgdHJhbnNmb3JtPSJyb3RhdGUoMTQwIDMwNyAyODkpIi8+PGVsbGlwc2UgY3g9IjMwNyIgY3k9IjI4OSIgcng9IjE3OCIgcnk9Ijc1IiBzdHJva2U9IiNlYzQxMjIiIHRyYW5zZm9ybT0icm90YXRlKDE0NSAzMDcgMjg5KSIvPjxlbGxpcHNlIGN4PSIzMDciIGN5PSIyODkiIHJ4PSIxNzgiIHJ5PSI3NSIgc3Ryb2tlPSIjZWM0MTIyIiB0cmFuc2Zvcm09InJvdGF0ZSgxNTAgMzA3IDI4OSkiLz48ZWxsaXBzZSBjeD0iMzA3IiBjeT0iMjg5IiByeD0iMTc4IiByeT0iNzUiIHN0cm9rZT0iI2VjNDEyMiIgdHJhbnNmb3JtPSJyb3RhdGUoMTU1IDMwNyAyODkpIi8+PGVsbGlwc2UgY3g9IjMwNyIgY3k9IjI4OSIgcng9IjE3OCIgcnk9Ijc1IiBzdHJva2U9IiNlYzQxMjIiIHRyYW5zZm9ybT0icm90YXRlKDE2MCAzMDcgMjg5KSIvPjxlbGxpcHNlIGN4PSIzMDciIGN5PSIyODkiIHJ4PSIxNzgiIHJ5PSI3NSIgc3Ryb2tlPSIjZWM0MTIyIiB0cmFuc2Zvcm09InJvdGF0ZSgxNjUgMzA3IDI4OSkiLz48ZWxsaXBzZSBjeD0iMzA3IiBjeT0iMjg5IiByeD0iMTc4IiByeT0iNzUiIHN0cm9rZT0iI2VjNDEyMiIgdHJhbnNmb3JtPSJyb3RhdGUoMTcwIDMwNyAyODkpIi8+PGVsbGlwc2UgY3g9IjMwNyIgY3k9IjI4OSIgcng9IjE3OCIgcnk9Ijc1IiBzdHJva2U9IiNlYzQxMjIiIHRyYW5zZm9ybT0icm90YXRlKDE3NSAzMDcgMjg5KSIvPjwvc3ZnPg==" alt="Interlocking blue and vermilion loops form a third pattern where they overlap."></section>
-<section id="example"><div><small>Practice loops × Version history</small>
-<h2>Rehearse What Changed Overnight</h2></div>
-<div><p>A musician repeats a tricky passage. A document editor tracks revisions. Together, they give a speaker a new way to practice a talk.</p>
-<p><strong>Read the cue. Recall the edit.</strong> See the last unchanged sentence. Try the revised opening from memory, then reveal it. If the text changes again, that transition goes back into practice.</p>
-<p>Without history, you hunt for edits. Without the loop, you can read the changes but never practice recalling them.</p>
-<a href="https://github.com/jongos/Incursion/blob/main/skills/incursion/references/examples.md">Explore the Full Example ↗</a></div></section>
-<section><div><small>Start with a frustration</small><h2>“We keep sharing restaurants. We never go.”</h2></div>
-<div><p>Borrow a rule from standby travel. The next restaurant link comes with a time and a condition.</p>
-<p class="lead">“Friday at seven if one more person is in by Thursday.”</p>
-<p>One yes turns a link into a plan. Everyone else can still join. Try it once with a place you’d happily visit as a pair.</p></div></section>
-<section><div><small>How it works</small><h2>What would make this worth doing twice?</h2></div>
-<div><p><strong>Start anywhere.</strong> A complaint, a sketch, “Polymarket for restaurants” or a product that feels unfinished.</p>
-<p><strong>Look further.</strong> Incursion explores what people want from the experience and borrows working rules from games, nature, rituals and other products.</p>
-<p><strong>Keep what matters.</strong> It tests different combinations against your constraints and suggests one idea to try. Ask for alternatives, a design system or a build plan when you need them.</p>
-<a href="https://github.com/jongos/Incursion/blob/main/tests/blind.md">See the blind comparisons ↗</a></div></section>
-<section id="install"><div><small>Start here</small><h2>Try Incursion</h2>
-<p>Already have Incursion? Save your local changes first. If you use a skill manager, update through it.</p>
-<p>Extract the ZIP into <code>~/.codex/skills/</code>. Check for <code>incursion/SKILL.md</code>, then restart Codex.</p>
-<p>Use your own words or try this example. Implementation requires an explicit request.</p>
-<div class="actions"><a class="button" href="https://raw.githubusercontent.com/jongos/Incursion/main/downloads/incursion-v0.4.0.zip">Download Skill ZIP ↓</a><a href="https://github.com/jongos/Incursion#install">Install Guide</a></div></div>
-<blockquote>$incursion My app saves recipes. I have 300 of them and still cook the same four meals. What would you change?</blockquote></section>
-</main><footer>Incursion · Jon Gosier<a href="https://github.com/jongos/Hex-Men">Explore Hex Men ↗</a></footer></body></html>
+<section class="hero">
+<picture><source media="(max-width: 600px)" srcset="mobile.webp"><img class="sky" src="worlds.webp" alt="" fetchpriority="high"></picture>
+<h1><img src="incursion.svg" alt="Incursion" width="720" height="112" style="height:auto"></h1>
+<p class="tag">Where Worlds Collide</p>
+<p class="intro">Incursion is a Codex skill that combines ideas from different worlds. Bring a problem, a product or half a thought.</p>
+<div class="actions"><a class="button" href="#install">Get Incursion <span aria-hidden="true">↓</span></a><a href="#example">Try a Collision ↓</a></div>
+</section>
+<section class="wrap" id="example" aria-labelledby="mix">
+<span class="eyebrow">Interactive examples</span>
+<h2 id="mix">Bring Two Worlds Together</h2>
+<p id="hint">A musician rehearses difficult passages. An editor tracks changes. What if a speaker could practice just the parts that changed?</p>
+<div class="pickers" hidden>
+<div class="choice"><label for="first">World One</label><select id="first"><option>Music rehearsal</option><option>Prediction markets</option><option>Relay racing</option></select></div>
+<span class="cross" aria-hidden="true">×</span>
+<div class="choice"><label for="second">World Two</label><select id="second"><option>Document editing</option><option>Restaurants</option><option>Group travel</option></select></div>
+</div>
+<div class="answer" aria-live="polite" aria-atomic="true">
+<h3>Rehearse What Changed Overnight</h3>
+<p>Read the last unchanged sentence of your talk. Try the new opening from memory, then reveal it. If someone edits that passage again, the transition goes back into rehearsal.</p>
+</div>
+<a href="https://github.com/jongos/Incursion/blob/main/skills/incursion/references/examples.md">Read the worked examples ↗</a>
+</section>
+<section class="wrap" id="install">
+<div><span class="eyebrow">Codex skill · v0.4.0</span>
+<h2>Get Incursion</h2>
+<p>Extract the ZIP into <code>~/.codex/skills/</code> and restart Codex. If you’re updating, back up your existing folder first.</p>
+<div class="actions"><a class="button" href="https://raw.githubusercontent.com/jongos/Incursion/main/downloads/incursion-v0.4.0.zip">Download ZIP ↓</a><a href="https://github.com/jongos/Incursion#install">Install guide ↗</a></div></div>
+<div><blockquote><code>$incursion My app saves recipes. I have 300 of them and still cook the same four meals. What would you change?</code></blockquote>
+<p>One thought is enough. Incursion can find the second ingredient. Bring your own references if you already have a combination in mind.</p></div>
+</section>
+<aside class="wrap more"><p>Start with one idea to try. Ask for a design, architecture or build plan when you’re ready. Implementation requires an explicit request.</p><a href="https://github.com/jongos/Incursion/blob/main/tests/blind.md">See the blind comparisons ↗</a></aside>
+</main>
+<footer><span>Incursion · Jon Gosier</span><a href="https://github.com/jongos/Incursion/blob/main/LICENSE">Apache 2.0</a><a href="https://github.com/jongos/Hex-Men">Explore Hex Men ↗</a></footer>
+<script>
+const answer = document.querySelector('.answer');
+const title = answer.querySelector('h3');
+const detail = answer.querySelector('p');
+const first = document.querySelector('#first');
+const second = document.querySelector('#second');
+const examples = [
+  [title.textContent, detail.textContent],
+  ['Practice the Dinner Rush', 'A kitchen crew replays the minute when three orders reached the pass at once. Start one order earlier each time until the team can get every dish to the table hot.'],
+  ['Rehearse the Connection', 'Before a tight train change, take turns calling out the next landmark from memory. Miss a turn? The route guide repeats that stretch with the previous landmark as your cue.'],
+  ['Spot the Fragile Paragraph', 'Before a review, editors privately predict which passage will need a rewrite. Start the discussion where opinions diverge most. The next revision shows which predictions held up.'],
+  ['Last Plate', 'Will there still be brisket at seven? Locals stake play points on the answer. A sudden drop in the odds might change your dinner plans. The kitchen confirms the last serving or everyone gets their points back.'],
+  ['Know When to Switch Trains', 'Travelers on the same route forecast whether a connection will hold. If the odds fall below your comfort level, the itinerary surfaces a backup. The actual departure settles the forecast.'],
+  ['Pass the Draft', 'Each editor leaves a question on the sentence where they stopped. The next editor answers it to take the pen. If the handoff expires, the sentence returns to the team with its question intact.'],
+  ['Carry the Order Across Shifts', 'At shift change, the incoming server takes a table by confirming its next unfinished request. A dessert still waiting in the kitchen stays with the outgoing server until someone accepts it.'],
+  ['Take the Next Leg', 'The person who led the group to the station hands off the next leg with a meeting point and a deadline. If nobody accepts, the current guide keeps the route and can nominate a backup.']
+];
+function update(){
+  const pair = examples[first.selectedIndex * 3 + second.selectedIndex];
+  title.textContent = pair[0];
+  detail.textContent = pair[1];
+}
+first.addEventListener('change', update);
+second.addEventListener('change', update);
+window.addEventListener('pageshow', update);
+document.querySelector('#hint').textContent = 'Choose a pair to explore nine sample ideas. Try your own combinations in Codex.';
+document.querySelector('.pickers').hidden = false;
+</script>
+</body></html>

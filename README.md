@@ -2,17 +2,27 @@
 
 ## Where Worlds Collide
 
-Incursion is a Codex skill for combining ideas. Bring a problem, a product you already have, a stack of references or half a thought. It looks for useful connections across different worlds and gives you one idea to try first.
+[![Two planets meet in a bright arc of fire](docs/worlds.webp)](https://jongos.github.io/Incursion/)
 
-> We keep sharing places to eat and somehow we never go anywhere.
-
-What if dinner plans worked like standby tickets? The next restaurant link gets a time and a simple condition. **Friday at seven if one more person is in by Thursday.** The first yes turns a suggestion into a plan. Everyone else can still join. If nobody bites, the person who suggested it gets to try a different time.
-
-The group already has plenty of recommendations. What might help is permission to go without waiting for six calendars to line up.
+**Incursion is a Codex skill for combining ideas.** Bring a problem, a product or half a thought. If you only have one ingredient, Incursion looks for a second one in another world.
 
 [Visit the landing page](https://jongos.github.io/Incursion/) · [Download the skill ZIP](https://raw.githubusercontent.com/jongos/Incursion/main/downloads/incursion-v0.4.0.zip) · [Explore Hex Men](https://github.com/jongos/Hex-Men)
 
-## An analogy works too
+## What Comes Out of a Collision?
+
+| One world | Another world | What changes for the user |
+| --- | --- | --- |
+| Music rehearsal | Document editing | A speaker practices the transitions that changed overnight. A fresh edit sends just that cue back to rehearsal. |
+| Prediction markets | Restaurants | Diners move dinner up when the crowd thinks the brisket will sell out. The kitchen confirms the result. |
+| Relay racing | Group travel | The next guide takes over by accepting a meeting point before departure. If the handoff expires, the current guide keeps the route. |
+
+[Explore all nine combinations](https://jongos.github.io/Incursion/#example) or start with a frustration of your own.
+
+> My app saves recipes. I have 300 of them and still cook the same four meals.
+
+Borrow a rule from a musician’s set list. Pair a familiar dish with one untried recipe that uses the same fresh ingredients. When you add a favorite to the week, you get a chance to try something new without buying a second basket of groceries.
+
+## An Analogy Works Too
 
 Try `$incursion poly market but for restaurants`. One product and a setting are enough. Incursion works out what makes each distinctive, explores who would use the combination and recommends a first experiment.
 
@@ -20,13 +30,7 @@ Try `$incursion poly market but for restaurants`. One product and a setting are 
 
 Try it with one pop-up and a paper ballot. Compare forecasts with current sales and see whether diners come back to learn the outcome. No money changes hands.
 
-## Start with two rules
-
-A musician repeats a difficult passage. A document editor knows which paragraphs changed. Bring those rules together and a speaker can **rehearse the transitions that changed overnight**. The previous line becomes a cue. The new opening stays hidden until the speaker tries it. Edit it again and that transition returns to practice.
-
-Take away the history and the speaker must find every edit. Take away the practice loop and the speaker gets a list of changes without a way to rehearse them.
-
-## What happens behind the scenes
+## What Happens Behind the Scenes
 
 Incursion asks what someone might want to feel as well as what they need to do. It looks for a familiar solution and a surprising one, tries different combinations and challenges the strongest candidate. If removing a borrowed rule changes nothing, it keeps working.
 
@@ -75,13 +79,13 @@ Ask for a full plan, a change to an existing product or a focused architecture r
 
 ## Project Files
 
-## How it did in blind comparisons
+## How It Did in Blind Comparisons
 
 On eight briefs, two model judges picked the final Incursion answer 9 times out of 16. A simple instruction to combine ideas earned 6 votes and standard Codex earned 1. Both judges preferred the simple instruction for connecting reading highlights. This small test measures model preferences. Incursion earned 12 votes in the first round. Both rounds, including all answers and ballots, are available below.
 
 Candidate v0.4.0 · [Skill entry](skills/incursion/SKILL.md) · [Behavior checks](tests/behavior.md) · [Evaluation results](tests/results.md) · [Blind comparisons](tests/blind.md) · [Landing page source](docs/index.html)
 
-## Maintainer checks
+## Maintainer Checks
 
 From this directory with Python 3.10+ and no third-party packages, run
 
