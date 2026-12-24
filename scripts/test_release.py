@@ -21,12 +21,19 @@ class Checks(unittest.TestCase):
         (self.root / "downloads").mkdir()
         archive = filename(ROOT)
         for name in ("docs/index.html", f"downloads/{archive}", f"downloads/{archive}.sha256",
-                     "README.md", "RESEARCH.md", "tests/behavior.md", "tests/results.md", "tests/fixture/index.html",
+                     "README.md", "RESEARCH.md", "tests/behavior.md", "tests/results.md", "tests/blind.md", "tests/briefs.txt",
+                     "tests/comparison/packet0.json", "tests/retest/packet0.json", "tests/retest/votes0.json", "tests/fixture/index.html",
                      "VERSION", "CHANGELOG.md"):
             target = self.root / name
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_bytes((ROOT / name).read_bytes())
         self.core = self.root / "skills/incursion/SKILL.md"
+
+    def test_blank_canvas(self):
+        interface = self.core.parent / "agents/openai.yaml"
+        with interface.open("ab") as stream:
+            stream.write(b'  default_prompt: "Use $incursion to make X for Y."\n')
+        self.assertRaises(ValueError, validate, self.root)
 
     def test_portable(self):
         self.assertEqual(build(validate(self.root)), build(self.files))
@@ -45,6 +52,10 @@ class Checks(unittest.TestCase):
     def test_example_link(self):
         self.mutate("docs/index.html", "references/examples.md", "references/missing.md")
         self.assertRaisesRegex(ValueError, "Example destination", filename, self.root)
+
+    def test_comparison_link(self):
+        self.mutate("docs/index.html", "tests/blind.md", "tests/missing.md")
+        self.assertRaisesRegex(ValueError, "Comparison destination", filename, self.root)
 
     def test_visible_tagline(self):
         self.mutate("docs/index.html", ">Where Worlds Collide<", ">Compare apps<")

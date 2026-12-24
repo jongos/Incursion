@@ -1,4 +1,3 @@
 interface:
   display_name: "Incursion"
   short_description: "Where Worlds Collide · Blend ideas across domains"
-  default_prompt: "Use $incursion to blend these two worlds into an original digital interaction. Show how the rules interact and what breaks without each one."

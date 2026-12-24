@@ -34,11 +34,10 @@ def validate(root=ROOT):
     require(re.match(r"---\nname: incursion\ndescription: [^:\n]{20,1024}\n---\n", core),
             "Invalid skill front matter")
     require(re.fullmatch(r'interface:\n  display_name: "Incursion"\n'
-                         r'  short_description: "[^"\n]{25,64}"\n'
-                         r'  default_prompt: "Use \$incursion [^"\n]+"\n',
+                         r'  short_description: "[^"\n]{25,64}"\n',
                          files["agents/openai.yaml"]), "Invalid interface")
     docs = {name: read(root / name) for name in
-            ("README.md", "RESEARCH.md", "CHANGELOG.md", "tests/behavior.md", "tests/results.md")}
+            ("README.md", "RESEARCH.md", "CHANGELOG.md", "tests/behavior.md", "tests/results.md", "tests/blind.md")}
     for name, body in {**files, **docs}.items():
         if not name.endswith(".md"):
             continue

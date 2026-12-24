@@ -53,6 +53,9 @@ def check_links(root, intro, name):
     example = "skills/incursion/references/examples.md"
     require(f"{repo}/blob/main/{example}" in page.links and (root / example).is_file(),
             "Example destination")
+    require(f"{repo}/blob/main/tests/blind.md" in page.links
+            and "[Blind comparisons](tests/blind.md)" in intro
+            and (root / "tests/blind.md").is_file(), "Comparison destination")
     for link in page.links:
         if link.startswith("#"):
             require(link[1:] in page.ids, f"Broken anchor: {link}")

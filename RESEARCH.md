@@ -16,3 +16,9 @@ Incursion uses these sources as design guidance. They do not establish that this
 ## How to challenge a result
 
 Keep the user goal fixed. Compare the proposed action with a single source and with two independent tools. Remove each input in turn. If only decoration or naming changes, reject the concept. If the action survives but requires manual work, state exactly which step returns. Test the proposed benefit against that baseline. This establishes a limited claim about the supplied material, never worldwide novelty.
+
+## Starting with a loose pitch
+
+[RapidNative’s idea generator](https://www.rapidnative.com/tools/app-idea-generator) invites a niche and advertises several ideas with market analysis and monetization. We reviewed the public page without submitting a prompt. Incursion borrows the low-effort start. Its alternatives must all connect the supplied ingredients and change a real decision.
+
+[Polymarket’s markets and events](https://docs.polymarket.com/concepts/markets-events) and [resolution rules](https://docs.polymarket.com/concepts/resolution) informed the example. A question has defined outcomes and a way to determine the result. The restaurant queue, volunteer forecasts, cutoff and unscored fallback are proposed adaptations. Whether they improve a host’s estimate needs testing.

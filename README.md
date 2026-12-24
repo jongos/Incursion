@@ -2,21 +2,37 @@
 
 ## Where Worlds Collide
 
-Bring two or more ideas. Incursion turns them into an interaction that depends on every one.
+Incursion is a Codex skill for combining ideas. Bring a problem, a product you already have, a stack of references or half a thought. It looks for useful connections across different worlds and gives you one idea to try first.
 
-[Visit the landing page](https://jongos.github.io/Incursion/) · [Download the skill ZIP](https://raw.githubusercontent.com/jongos/Incursion/main/downloads/incursion-v0.2.0.zip) · [Explore Hex Men](https://github.com/jongos/Hex-Men)
+> We keep sharing places to eat and somehow we never go anywhere.
+
+What if dinner plans worked like standby tickets? The next restaurant link gets a time and a simple condition. **Friday at seven if one more person is in by Thursday.** The first yes turns a suggestion into a plan. Everyone else can still join. If nobody bites, the person who suggested it gets to try a different time.
+
+The group already has plenty of recommendations. What might help is permission to go without waiting for six calendars to line up.
+
+[Visit the landing page](https://jongos.github.io/Incursion/) · [Download the skill ZIP](https://raw.githubusercontent.com/jongos/Incursion/main/downloads/incursion-v0.4.0.zip) · [Explore Hex Men](https://github.com/jongos/Hex-Men)
+
+## An analogy works too
+
+Try `$incursion poly market but for restaurants`. One product and a setting are enough. Incursion works out what makes each distinctive, explores who would use the combination and recommends a first experiment.
+
+**Who spotted the next local favorite first?** Imagine earning a reputation for discovering restaurants early. Predict which guest dish will make the regular menu by next month. Friends can follow people with a track record for spotting a hit. The restaurant’s dated menu settles the question. Missing evidence leaves a prediction unscored.
+
+Try it with one pop-up and a paper ballot. Compare forecasts with current sales and see whether diners come back to learn the outcome. No money changes hands.
+
+## Start with two rules
 
 A musician repeats a difficult passage. A document editor knows which paragraphs changed. Bring those rules together and a speaker can **rehearse the transitions that changed overnight**. The previous line becomes a cue. The new opening stays hidden until the speaker tries it. Edit it again and that transition returns to practice.
 
 Take away the history and the speaker must find every edit. Take away the practice loop and the speaker gets a list of changes without a way to rehearse them.
 
-## How Incursion Blends Ideas
+## What happens behind the scenes
 
-1. **Bring the ingredients.** Use concepts, physical objects, games, rituals, features, workflows, screenshots, websites, apps or repositories. A description is enough to start.
-2. **Find the working rules.** Incursion traces who acts, what changes and which limits matter. It distinguishes supplied premises from observed behavior.
-3. **Make the rules interact.** Ask for several possibilities or one focused answer. Each idea must use every required ingredient. A new color scheme or two tools on adjacent tabs fails the test.
-4. **Remove each ingredient.** Incursion explains what stops working. If the inputs cannot be combined under your constraints, it identifies the conflict. With only one input it asks for another.
-5. **Follow the strongest interaction into software.** Request a product spec, visual system, architecture, roadmap or an explicitly authorized implementation.
+Incursion asks what someone might want to feel as well as what they need to do. It looks for a familiar solution and a surprising one, tries different combinations and challenges the strongest candidate. If removing a borrowed rule changes nothing, it keeps working.
+
+It favors an idea you can explain in a sentence, try cheaply and still value the tenth time. Ask for alternatives if you want to explore.
+
+**Already have a product?** Show the step people abandon. Incursion looks for disconnected features, data you can legitimately reuse and steps you could remove. It can follow the idea into a plan or an explicitly authorized build.
 
 [Read the blending method](skills/incursion/references/blending.md) · [Research behind the method](RESEARCH.md)
 
@@ -24,7 +40,7 @@ Take away the history and the speaker must find every edit. Take away the practi
 
 Already have Incursion? Save any local changes outside the skills folder before updating. Keep the previous folder as a backup until the new version works. If you use a skill manager, update through that manager.
 
-1. Download the ZIP above and check its [SHA-256 checksum](https://github.com/jongos/Incursion/blob/main/downloads/incursion-v0.2.0.zip.sha256).
+1. Download the ZIP above and check its [SHA-256 checksum](https://github.com/jongos/Incursion/blob/main/downloads/incursion-v0.4.0.zip.sha256).
 2. Extract the ZIP into `~/.codex/skills/` or copy the complete `skills/incursion` folder from this repository. Check for `~/.codex/skills/incursion/SKILL.md`. If you see two nested incursion folders, move the inner one up a level.
 3. Restart Codex and try the prompt below. If the update fails, restore your saved folder and restart Codex.
 
@@ -32,7 +48,7 @@ The skill works independently. No companion skills, services or Python runtime a
 
 ## Try It
 
-No attachments needed.
+Open Incursion and write naturally. These examples are optional.
 
 > Use $incursion to blend a musician’s practice loop with document version history. I’m rehearsing a talk that changed overnight. Give me three ways the edits could change what I practice. Show what each idea loses without either input.
 
@@ -44,7 +60,7 @@ For a project you already have, attach the relevant files or authorized links an
 
 [Explore the rehearsal and repair examples](skills/incursion/references/examples.md)
 
-## What You Get
+## What You Can Ask For
 
 | Deliverable | Decision it helps you make |
 | --- | --- |
@@ -59,7 +75,11 @@ Ask for a full plan, a change to an existing product or a focused architecture r
 
 ## Project Files
 
-Candidate v0.2.0 · [Skill entry](skills/incursion/SKILL.md) · [Behavior checks](tests/behavior.md) · [Evaluation results](tests/results.md) · [Landing page source](docs/index.html)
+## How it did in blind comparisons
+
+On eight briefs, two model judges picked the final Incursion answer 9 times out of 16. A simple instruction to combine ideas earned 6 votes and standard Codex earned 1. Both judges preferred the simple instruction for connecting reading highlights. This small test measures model preferences. Incursion earned 12 votes in the first round. Both rounds, including all answers and ballots, are available below.
+
+Candidate v0.4.0 · [Skill entry](skills/incursion/SKILL.md) · [Behavior checks](tests/behavior.md) · [Evaluation results](tests/results.md) · [Blind comparisons](tests/blind.md) · [Landing page source](docs/index.html)
 
 ## Maintainer checks
 

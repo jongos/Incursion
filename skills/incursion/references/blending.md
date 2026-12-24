@@ -1,33 +1,43 @@
-# Cross-domain blending
+# Creative synthesis
 
-## Strip the names off
+## Find the need
 
-For each input record its own purpose, actor, scarce resource, trigger, action, state before and after, feedback, exception and constraint. Write the useful rule as a verb and relationship without the original nouns. Keep enough detail to predict what changes. “Make it social” is too vague. “A participant can pass the next turn only after acknowledging the previous contribution” is testable.
+Read the user's words, context, constraints and tone. Preserve a precise brief. For a complaint or fragment, picture the moment someone gets stuck. Consider a different explanation before settling. Too many saved options might signal trouble committing, finding or trusting a choice. Choose the reading that explains the most with the fewest assumptions. Offer something useful before inviting correction. Clarify missing authority before acting.
 
-For a physical process, map signals and material limits. For a practice, map roles, timing and consent. For an abstract idea, state a working interpretation and its limits. Separate supplied premises from real-world claims. When a missing rule matters, branch on it or propose a reversible assumption. Do not invent a source feature to complete the analogy.
+Separate the functional job from the emotional payoff. Ask what someone hopes to feel, fears losing, remembers, trusts or would tell a friend. What earns a second visit once novelty fades? Treat motives as hypotheses. Turn the most plausible one into an interaction and a way to test it. For example, if relief matters, let the user see a loose end is genuinely settled. Avoid pressure, compulsive rewards and false certainty.
 
-## Find the connection
+## Go looking for the missing ingredient
 
-Map a relationship in one world to a relationship in another. Identify the shared problem or tension. A useful connection might be a queue and a rhythm, an interruption and a bookmark, or a scarce physical resource and an editing right. Try both directions. Ask what B changes about A's usual operation, then what A changes about B.
+For each input identify actor, trigger, scarce resource, choice, state change, signal, exception and constraint. Strip away names. Express a causal rule such as “only the person holding the turn can release it.” Which promise depends on that rule? Distinguish observed behavior from your interpretation.
 
-For each promising mapping record source and locator → transferable rule → target object and action → invariant kept → assumption discarded. State where the analogy fails. Physical scarcity need not become artificial scarcity. A public ritual need not expose private records. An analogy supplies an idea, never a permission or a performance guarantee.
+When inspiration is sparse, find a system that solves the same tension and a distant one that handles it differently. Search by relationship, including outside software. Use these as starting points, never a required list.
 
-## Explore a small set
+- Uncertainty → a prediction market updates a forecast, a card reveal stages information, a pollinator samples alternatives.
+- Coordination → a relay passes authority, a jazz cue changes who leads, a freight depot consolidates partial loads.
+- Scarcity → a sports draft rotates priority, a building separates conflicting traffic, a host keeps a place open.
+- Trust and mastery → a community ritual reciprocates help, a game rehearses a hard move safely, a musician resumes just before a mistake.
 
-Vary two or three independent choices such as who initiates, when a change takes effect, what persists or how the next actor learns. Try two values per choice. Remove incompatible pairs, then check whole combinations. Sample within the agreed budget instead of generating the full Cartesian product. Do not spend extra model calls by default.
+Borrow the useful relationship. Discard accidental baggage like gambling, surveillance or artificial scarcity. Prefer a rule that removes effort, changes a decision or makes an invisible consequence clear. Never claim a proposed ingredient came from the user. Use existing evidence first. Research only material unknowns within scope and budget.
 
-For open-ended work pursue three directions:
+For “X for Y” and loose analogies, tentatively interpret ambiguous names. Check product facts or work conditionally. Identify what brings people back to X. Give Y its own actors, timing, stakes and source of truth. Try different roles. Map actor to actor, object to object and feedback to decision. Show how Y changes the rule from X. Name where it breaks. A forecast of a quoted wait measures the quote, not elapsed time.
 
-- Connect mechanisms. Feed the output of one operation into the next and remove a manual step.
-- Explore a different sequence or feedback loop. Let the result of one action change the next available action.
-- Transform a rule. Reverse who initiates, remove an assumed step or change the unit of work while preserving the user's constraints.
+For an existing product trace the current path and where momentum dies. Look for disconnected features, underused permitted data, redundant steps, overlooked users and alternative uses of the strongest feature. Try deleting a step before adding a screen. Preserve working paths, rights and recovery. Never repurpose private data without authority.
 
-Describe each as an actual moment of use. If the same trigger, state transition and result survive a rename, merge the duplicates. Respect a request for one answer. Treat named ingredients as required. Distinguish them from optional inspiration and alternative references.
+## Explore and revise privately
 
-## Prove each blend before choosing
+Work within one pass, no extra model calls by default. For a tight brief contrast the obvious approach with a challenger. For ambiguous or difficult briefs sketch roughly 4–6 distinct rules. Expand toward 12 only when a real tension remains and budget permits. These are ceilings for exploration, never quotas or output limits.
 
-1. Walk one ordinary use and a disruption from visible cue through user choice, state change, feedback and recovery. Resolve competing interaction models, symbols, ownership and timing. Name any new rule needed to make the blend work.
-2. Label inherited mechanics, transformations and the emergent behavior. Remove each contributing input separately. Name the behavior lost each time. If nothing changes, rework the idea. Only optional inputs can be dropped. Compare with simply using the sources side by side and with the best single source. If either already achieves the same result, recombine before presenting it. Limit novelty claims to the evidence reviewed.
-3. Include a loss test for every ingredient, e.g. “Without the deadline, a late acceptance could replace the new owner.” A table with one “Without” column per input also works. Added rules cannot do all the work.
-4. Compare directions on the same user outcome, added burden, accessibility, reversibility and feasibility. Keep the most promising surprise, not necessarily the most elaborate one. Show a counterexample that could overturn the choice. A useful experiment can proceed with unknown demand. Decline to claim a breakthrough if none survives.
-5. Connect the chosen interaction to one original visual or tactile cue, a component state, stored or transient data, an operation, its owner and a failure test. Offer a low-cost prototype against the simpler baseline. Preserve a fallback when the feedback signal fails.
+Try both directions. Change who initiates, reverse an incentive, change the unit of work or let one action determine the next. Walk a shared object through cue, action, consequence and feedback. Reject cosmetic variants. Compare with today's workaround, the strongest source alone and separate use. Remove each ingredient. What specific behavior disappears? Added rules cannot do all the work.
+
+## Choose for the user
+
+First screen for hard constraints, real benefit, access, consent, feasibility, accessibility and recovery. Then compare survivors on the same job.
+
+- Synthesis and surprise. What new action emerges from an unexpected connection?
+- Desirability and durability. Who chooses it again and why?
+- Coherence and inevitability. Does one step naturally cause the next without explaining the analogy?
+- Distinctiveness and simplicity. Can someone retell the difference in a sentence? Remove a moving part and check again.
+
+Challenge the leader with a likely failure or a reason someone would ignore it. Repair it with a useful property of a rival, simplify and retest. Repeat if the repair introduces another failure. Stop at diminishing returns or the budget. Prefer the least burdensome convincing answer. If none fits literally, offer a safe manual trial, simulation or conditional change and state what must hold before building. Never relax constraints silently.
+
+Show the strongest version through use. Compare with a simple baseline on a measurable outcome. Keep novelty claims within reviewed evidence. For software connect the key cue to state, an operation, its owner and a fallback.

@@ -1,10 +1,10 @@
 # Synthetic examples
 
-All source details below are fictional. The examples illustrate selected decisions.
+All inputs are fictional.
 
 ## Rehearsal loops × document history
 
-Fictional inputs. A musician repeats a difficult bar with a lead-in. An editor records which paragraphs changed. A speaker needs to rehearse a revised talk.
+A musician repeats a difficult bar with a lead-in. An editor records which paragraphs changed. A speaker needs to rehearse a revised talk.
 
 - Connect them by making a practice list of changed paragraphs.
 - Change the feedback loop. When the speaker stumbles, widen the practice window by one sentence on each side of the revised passage.
@@ -48,6 +48,6 @@ Prove scoped reads first. Ship claims and recovery together only after these che
 - The release of R1 commits but its reply is lost. Another technician claims R2. Replaying the R1 release leaves R2 intact and records no second release.
 - A technician or revoked supervisor attempting release or replay receives denial with no protected details or mutation.
 
-## Evolution under a hard boundary
+## A vague complaint
 
-A fictional editor guide E §3 verifies private draft autosave. A supplied gallery G frame 2 shows a public feed. Posting policy is Unknown. Keep autosave private. Reject automatic publication because it crosses audiences, accepting an extra explicit submit step. Defer feed synchronization until moderation rules exist. Preserve existing draft links and restore. Given a revoked editor with an open draft, submitting must create no public record. Verify server state before enabling the new route.
+“I always abandon my packing list.” Suppose the friction is uncertainty at the door. Borrow a theater cue. As the traveler checks off the last item for a room, reveal the next room and its first item. Reopening an earlier item flags that room before departure. Try one trip against a flat list. If missed items persist, check whether the real issue is remembering what to pack.

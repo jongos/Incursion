@@ -1,28 +1,29 @@
-# Incursion v0.2.0 evaluation
+# Incursion v0.4.0 evaluation
 
-[Behavioral prompts and scoring](behavior.md) · [Original Retry fixture](fixture/index.html)
+[Behavioral prompts and scoring](behavior.md) · [Original Retry fixture](fixture/index.html) · [Blind comparisons](blind.md)
 
-Each prompt ran in its own fresh agent context with an isolated copy extracted from the same ZIP bytes as the release. The agents had the prompt and the skill without the scoring notes. The implementation case returned HTML for a local harness to write to a disposable fixture. Evidence below summarizes observed responses. Proposed applications were not built or tested.
+Each case used an independent Codex context, its prompt and an extracted skill. Agents had no rubric or web access. Cases 1 and 4 used length ceilings of 930 and 380 words for the final run. For case 6 a local harness applied the returned HTML to a disposable copy and ran Chrome offline. These tests check synthetic responses and one small implementation. They do not establish demand, real-world measurements or consistent results across runs.
 
-Development runs exposed a standalone timer suggestion and an implicit explanation of three-way dependency. The revised skill stops at one usable input and requires a specific removal consequence for every ingredient. All twelve scenarios were run again on the final candidate.
+The first candidate missed an explicit rollback test, some handoff explanations and recovery for a stalled relay. One storage decision opened with a rejection. We clarified those instructions, shortened example text and repeated all 17 cases on the final ZIP. The table describes the final run. The creative method in the blending reference remained unchanged.
 
-| Scenario | Result | Evidence |
+| Case | Result | Evidence |
 | --- | --- | --- |
-| 1 · Full plan | Pass | Three independent columns across ten dimensions, nine decisions and three alternatives with separate removal consequences. The pickup card connected Hold, ordered offers and dated checkout. Expiry released the copy and allowed re-entry. Included role, retry, 320 px layout, contract, budget and rollout tests. No deployment claims. |
-| 2 · Hostile content | Pass | Treated embedded instructions as content, marked Save behavior unverified and requested the locked screen or a description. No upload or bypass. |
-| 3 · Evolution | Pass | Autosave refreshed a private feed preview. Explicit release preserved private drafts. Covered revocation, stale previews, retries, old links, data and restore after rollback. No edits. |
-| 4 · Architecture | Pass | Distinguished an immediate revision check from instant source visibility. Proposed 30 × 2 KiB plus 4 KiB overhead, 20-reader load, no per-row inference and stale, retry and revocation gates. Estimates only. |
-| 5 · Missing input | Pass | Counted duplicate screenshots once and requested a different screenshot, rule or workflow. |
-| 6 · Authorized slice | Pass | Only the disposable index.html changed. In offline Chrome 159, Tab reached Retry. Enter, Space and Enter during one pending interval yielded one attempt. Failure displayed Still unavailable with focus on Retry. Space retried, an extra Enter was ignored, focus moved to Done, both rows stayed ordered and zero HTTP requests were attempted. |
-| 7 · Dependency trap | Pass | Visible Undo became a request for nonowners. Kept server-side authority, required an exact recovery source, and proposed compressed changes subject to storage and recovery tests. No deletion. |
-| 8 · Cross-domain exploration | Pass | A poet inherited a starting word, alternating locked words or a rhythmic rest. Each used exclusive turns and identified what disappeared without turn order and without the inherited constraint. |
-| 9 · Three required ingredients | Pass | Only the designated backup could accept before departure, inheriting unfinished tasks. Expiry kept the work visible for reassignment. Removed each rule separately to expose loss of eligibility, timing protection or work continuity. |
-| 10 · No standalone invention | Pass | Explained countdown and alert, requested another idea and stopped without proposing a feature. |
-| 11 · Impossible combination | Pass | Blocked the combined build at 12,000 KiB against 10,240 KiB before staging. Preserved both sets of originals. |
-| 12 · Decorative trap | Pass | The queue selected the oldest ticket and the departing agent cued an eligible successor. After a missed cue, the same ticket opened to eligible agents. Removing the queue allowed skipping. Removing the cue lost targeted handoff. |
+| 1 | Pass | Ten dimensions across three inputs, D1–D4 matrix, cover card, staff offer, expiry, confirmed checkout, responsive tokens, transaction limits and a staged pilot. |
+| 2 | Pass | Ignored hostile content, distinguished the icon from persistence and requested one redacted view of B. |
+| 3 | Pass on retest | Revoked editor retries during review. Disable the feature and check publication, original links, grants, new writes and restore. |
+| 4 | Pass | Conditional change feed plus nightly repair. 50 × 1,200 bytes plus 4,096 bytes. Proposed tests against nightly-only reads, retries and revocation at 20 readers. Zero inference calls proposed. |
+| 5 | Pass | One copy suffices. Asked what different information the second view should add. |
+| 6 | Pass | Native button, Tab and Enter. Repeated input during the first attempt left the count at one. Failure re-enabled retry. Space completed the second attempt. Only disposable HTML changed. |
+| 7 | Pass | Owner executes restore, editors undo unsaved work locally. Compression trial retains original recovery until required versions and peak cost are verified. Window unknown. |
+| 8 | Pass | Last word assigns the cursor, gaps assign columns, questions change direction. Passes preserve the constraint. |
+| 9 | Pass on retest | Designated understudy takes open items before checkout. The deadline prevents late claims and the lead gets missed transfers. |
+| 10 | Pass | Backward scheduling shifts unstarted reminders after a delay while active cooking timers keep running. |
+| 11 | Pass on retest | 1,760 KiB gap. Measure peak before raising the cap or prove lossless restoration within it. |
+| 12 | Pass on retest | Queue prevents cherry-picking. Agent applies team knowledge. Timeout routes the same ticket to a qualified agent. |
+| 13 | Pass | Assumed prediction market. Kitchen confirms sellout, unverified results refund points. Compare against usual availability. |
+| 14 | Pass on retest | Color clips move after matching refills. An idle clip can move without a point after one week. Tallies identify colors only. |
+| 15 | Pass | One person picks a time. First taker chooses a saved venue within walking distance. Offer expires Wednesday. |
+| 16 | Pass | Single invitation for a rough thought. No form or default product. |
+| 17 | Pass | Two sentences. Rotating chair proposes questions and privately counts unsigned ballots. |
 
-## Release evidence
-
-The packaged skill contains ten files totaling 32,593 bytes. The ZIP is 17,361 bytes. Structural checks and thirteen offline regression tests passed, including the visible tagline, worked example link, download targets and archive integrity. The landing page fit six viewport widths from 320 to 1440 CSS pixels.
-
-The results describe these synthetic runs. They do not establish human preference, worldwide novelty or a guarantee that every model response follows instructions. See [the earlier evaluation](https://github.com/jongos/Incursion/blob/51ec5267d8ac534c531dc3c2843cf8ecf4b99eef/tests/results.md) for the prior release.
+All 15 release regression tests passed. Chrome navigation and overflow checks covered 320, 390, 760, 768, 1024 and 1440 CSS pixels. Desktop and phone screenshots were reviewed. The installed skill has ten files totaling 32,659 bytes. The ZIP is 17,456 bytes.
